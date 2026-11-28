@@ -4,7 +4,7 @@
   "episode_ended": false,
   "episode_title": "DEEPER STATES EPISODE 443-444 36HR SPECIAL",
   "episode_started_at": 1795847200.5638728,
-  "updated_at": 1795903266,
+  "updated_at": 1795903566,
   "tracks": [
     {
       "artist": "ID",
@@ -2913,6 +2913,21 @@
         "key": "#39e6e6",
         "play_count": "#f0f224",
         "artist": "#506ce6",
+        "bpm": "#50e680"
+      }
+    },
+    {
+      "artist": "Andres Moris",
+      "title": "Bender (Original Mix)",
+      "label": "Undergroove Music",
+      "started_at": 1795903566.725246,
+      "key": "7A",
+      "bpm": 121.9922,
+      "deeper_states_play_count": 12,
+      "colours": {
+        "key": "#39e6e6",
+        "play_count": "#f22424",
+        "artist": "#50e671",
         "bpm": "#50e680"
       }
     }
