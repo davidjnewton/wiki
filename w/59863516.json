@@ -4,7 +4,7 @@
   "episode_ended": false,
   "episode_title": "DEEPER STATES EPISODE 443-444 36HR SPECIAL",
   "episode_started_at": 1795847200.5638728,
-  "updated_at": 1795905186,
+  "updated_at": 1795905498,
   "tracks": [
     {
       "artist": "ID",
@@ -3018,6 +3018,21 @@
         "key": "#39e6e6",
         "play_count": "#24f2d2",
         "artist": "#d9e650",
+        "bpm": "#50e680"
+      }
+    },
+    {
+      "artist": "JOAQUIN SALMAIN & KRYPTONE",
+      "title": "Mulberry (Intro Mix)",
+      "label": "Mango Alley",
+      "started_at": 1795905498.9634714,
+      "key": "10B",
+      "bpm": 121.9922,
+      "deeper_states_play_count": 0,
+      "colours": {
+        "key": "#b27ee6",
+        "play_count": "#2424f2",
+        "artist": "#50e6a5",
         "bpm": "#50e680"
       }
     }
