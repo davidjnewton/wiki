@@ -4,7 +4,7 @@
   "episode_ended": false,
   "episode_title": "DEEPER STATES EPISODE 443-444 36HR SPECIAL",
   "episode_started_at": 1795847200.5638728,
-  "updated_at": 1795902855,
+  "updated_at": 1795903266,
   "tracks": [
     {
       "artist": "ID",
@@ -2898,6 +2898,21 @@
         "key": "#39e6e6",
         "play_count": "#f26924",
         "artist": "#5093e6",
+        "bpm": "#50e680"
+      }
+    },
+    {
+      "artist": "Dave Lazenby, Jon Towell",
+      "title": "Steel Yard (Gowzer Remix)",
+      "label": "Forensic",
+      "started_at": 1795903266.6915505,
+      "key": "7A",
+      "bpm": 121.9914,
+      "deeper_states_play_count": 5,
+      "colours": {
+        "key": "#39e6e6",
+        "play_count": "#f0f224",
+        "artist": "#506ce6",
         "bpm": "#50e680"
       }
     }
