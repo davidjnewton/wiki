@@ -4,7 +4,7 @@
   "episode_ended": false,
   "episode_title": "DEEPER STATES EPISODE 443-444 36HR SPECIAL",
   "episode_started_at": 1795847200.5638728,
-  "updated_at": 1795904133,
+  "updated_at": 1795904400,
   "tracks": [
     {
       "artist": "ID",
@@ -2958,6 +2958,21 @@
         "key": "#39e6e6",
         "play_count": "#24f247",
         "artist": "#e6cd50",
+        "bpm": "#50e680"
+      }
+    },
+    {
+      "artist": "CAMILA (AR)",
+      "title": "Spellbound (Extended Mix)",
+      "label": "Univack",
+      "started_at": 1795904400.8202581,
+      "key": "7A",
+      "bpm": 121.9922,
+      "deeper_states_play_count": 4,
+      "colours": {
+        "key": "#39e6e6",
+        "play_count": "#b1f224",
+        "artist": "#9150e6",
         "bpm": "#50e680"
       }
     }
