@@ -4,7 +4,7 @@
   "episode_ended": false,
   "episode_title": "DEEPER STATES EPISODE 443-444 36HR SPECIAL",
   "episode_started_at": 1795847200.5638728,
-  "updated_at": 1795906630,
+  "updated_at": 1795906831,
   "tracks": [
     {
       "artist": "ID",
@@ -3093,6 +3093,21 @@
         "key": "#8f39e6",
         "play_count": "#65f224",
         "artist": "#50e6aa",
+        "bpm": "#50e67a"
+      }
+    },
+    {
+      "artist": "Franky Carbon-e",
+      "title": "Melancholy Pulse (Original Mix)",
+      "label": "Superordinate Music",
+      "started_at": 1795906831.1058125,
+      "key": "10A",
+      "bpm": 122.99999999999999,
+      "deeper_states_play_count": 1,
+      "colours": {
+        "key": "#8f39e6",
+        "play_count": "#24f2d2",
+        "artist": "#85e650",
         "bpm": "#50e67a"
       }
     }
