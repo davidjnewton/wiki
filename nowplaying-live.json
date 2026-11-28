@@ -4,7 +4,7 @@
   "episode_ended": false,
   "episode_title": "DEEPER STATES EPISODE 443-444 36HR SPECIAL",
   "episode_started_at": 1795847200.5638728,
-  "updated_at": 1795906123,
+  "updated_at": 1795906462,
   "tracks": [
     {
       "artist": "ID",
@@ -3063,6 +3063,21 @@
         "key": "#b27ee6",
         "play_count": "#24f2d2",
         "artist": "#e6ac50",
+        "bpm": "#50e67a"
+      }
+    },
+    {
+      "artist": "Gorje Hewek, Facundo Losardo ",
+      "title": "Endless History (Original Mix)",
+      "label": "Shanti Radio Moscow",
+      "started_at": 1795906462.0716934,
+      "key": "10A",
+      "bpm": 123.0004,
+      "deeper_states_play_count": 1,
+      "colours": {
+        "key": "#8f39e6",
+        "play_count": "#24f2d2",
+        "artist": "#50d4e6",
         "bpm": "#50e67a"
       }
     }
