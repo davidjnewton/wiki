@@ -4,7 +4,7 @@
   "episode_ended": false,
   "episode_title": "DEEPER STATES EPISODE 443-444 36HR SPECIAL",
   "episode_started_at": 1795847200.5638728,
-  "updated_at": 1795905498,
+  "updated_at": 1795905844,
   "tracks": [
     {
       "artist": "ID",
@@ -3034,6 +3034,21 @@
         "play_count": "#2424f2",
         "artist": "#50e6a5",
         "bpm": "#50e680"
+      }
+    },
+    {
+      "artist": "Gai Barone, Micah Paul Lukasewich",
+      "title": "Prisma, Pt. 2 (Original Mix)",
+      "label": "Balance Music",
+      "started_at": 1795905844.0040917,
+      "key": "10B",
+      "bpm": 122.9832,
+      "deeper_states_play_count": 6,
+      "colours": {
+        "key": "#b27ee6",
+        "play_count": "#f2c024",
+        "artist": "#50e68c",
+        "bpm": "#50e67a"
       }
     }
   ],
