@@ -4,7 +4,7 @@
   "episode_ended": false,
   "episode_title": "DEEPER STATES EPISODE 443-444 36HR SPECIAL",
   "episode_started_at": 1795847200.5638728,
-  "updated_at": 1795904661,
+  "updated_at": 1795904934,
   "tracks": [
     {
       "artist": "ID",
@@ -2988,6 +2988,21 @@
         "key": "#39e6e6",
         "play_count": "#24f247",
         "artist": "#e6507b",
+        "bpm": "#50e680"
+      }
+    },
+    {
+      "artist": "Kasper Koman",
+      "title": "Mon Nom",
+      "label": "keep my letters",
+      "started_at": 1795904934.8994749,
+      "key": "7A",
+      "bpm": 121.9922,
+      "deeper_states_play_count": 2,
+      "colours": {
+        "key": "#39e6e6",
+        "play_count": "#24f247",
+        "artist": "#e6e350",
         "bpm": "#50e680"
       }
     }
