@@ -4,7 +4,7 @@
   "episode_ended": false,
   "episode_title": "DEEPER STATES EPISODE 443-444 36HR SPECIAL",
   "episode_started_at": 1795847200.5638728,
-  "updated_at": 1795907722,
+  "updated_at": 1795908055,
   "tracks": [
     {
       "artist": "ID",
@@ -3153,6 +3153,21 @@
         "key": "#e639e6",
         "play_count": "#65f224",
         "artist": "#e65093",
+        "bpm": "#50e67a"
+      }
+    },
+    {
+      "artist": "Abity",
+      "title": "Hitme",
+      "label": "Mango Alley",
+      "started_at": 1795908055.2314916,
+      "key": "11A",
+      "bpm": 123.0004,
+      "deeper_states_play_count": 1,
+      "colours": {
+        "key": "#e639e6",
+        "play_count": "#24f2d2",
+        "artist": "#6750e6",
         "bpm": "#50e67a"
       }
     }
