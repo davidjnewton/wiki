@@ -4,7 +4,7 @@
   "episode_ended": false,
   "episode_title": "DEEPER STATES EPISODE 443-444 36HR SPECIAL",
   "episode_started_at": 1795847200.5638728,
-  "updated_at": 1795908277,
+  "updated_at": 1795908568,
   "tracks": [
     {
       "artist": "ID",
@@ -3183,6 +3183,21 @@
         "key": "#e639e6",
         "play_count": "#24f247",
         "artist": "#e6d750",
+        "bpm": "#50e67a"
+      }
+    },
+    {
+      "artist": "Redspace",
+      "title": "Not The Same Anymore (Nicholas Van Orton Remix)",
+      "label": "Balkan Connection South America",
+      "started_at": 1795908568.2859116,
+      "key": "11A",
+      "bpm": 123.0,
+      "deeper_states_play_count": 4,
+      "colours": {
+        "key": "#e639e6",
+        "play_count": "#b1f224",
+        "artist": "#e65058",
         "bpm": "#50e67a"
       }
     }
