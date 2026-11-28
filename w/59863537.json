@@ -4,7 +4,7 @@
   "episode_ended": false,
   "episode_title": "DEEPER STATES EPISODE 443-444 36HR SPECIAL",
   "episode_started_at": 1795847200.5638728,
-  "updated_at": 1795905844,
+  "updated_at": 1795906123,
   "tracks": [
     {
       "artist": "ID",
@@ -3048,6 +3048,21 @@
         "key": "#b27ee6",
         "play_count": "#f2c024",
         "artist": "#50e68c",
+        "bpm": "#50e67a"
+      }
+    },
+    {
+      "artist": "Matias Delongaro",
+      "title": "Channel (Original Mix)",
+      "label": "Sound Avenue",
+      "started_at": 1795906123.0404737,
+      "key": "10B",
+      "bpm": 122.976,
+      "deeper_states_play_count": 1,
+      "colours": {
+        "key": "#b27ee6",
+        "play_count": "#24f2d2",
+        "artist": "#e6ac50",
         "bpm": "#50e67a"
       }
     }
