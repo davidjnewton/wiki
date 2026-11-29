@@ -4,7 +4,7 @@
   "episode_ended": false,
   "episode_title": "DEEPER STATES EPISODE 443-444 36HR SPECIAL",
   "episode_started_at": 1795847200.5638728,
-  "updated_at": 1795909984,
+  "updated_at": 1795910521,
   "tracks": [
     {
       "artist": "ID",
@@ -3273,6 +3273,36 @@
         "key": "#e639e6",
         "play_count": "#f0f224",
         "artist": "#b950e6",
+        "bpm": "#50e67a"
+      }
+    },
+    {
+      "artist": "Ruben Karapetyan",
+      "title": "Between The Lines (Original Mix)",
+      "label": "Meanwhile",
+      "started_at": 1795910248.4635274,
+      "key": "11A",
+      "bpm": 123.0004,
+      "deeper_states_play_count": 3,
+      "colours": {
+        "key": "#e639e6",
+        "play_count": "#65f224",
+        "artist": "#d450e6",
+        "bpm": "#50e67a"
+      }
+    },
+    {
+      "artist": "Doppel",
+      "title": "Dragon (Original Mix)",
+      "label": "Vapour",
+      "started_at": 1795910521.491869,
+      "key": "12A",
+      "bpm": 123.0,
+      "deeper_states_play_count": 3,
+      "colours": {
+        "key": "#e6398f",
+        "play_count": "#65f224",
+        "artist": "#82e650",
         "bpm": "#50e67a"
       }
     }
