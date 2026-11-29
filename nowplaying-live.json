@@ -4,7 +4,7 @@
   "episode_ended": false,
   "episode_title": "DEEPER STATES EPISODE 443-444 36HR SPECIAL",
   "episode_started_at": 1795847200.5638728,
-  "updated_at": 1795920422,
+  "updated_at": 1795920755,
   "tracks": [
     {
       "artist": "ID",
@@ -3828,6 +3828,21 @@
         "key": "#39e639",
         "play_count": "#24f2d2",
         "artist": "#af50e6",
+        "bpm": "#50e67a"
+      }
+    },
+    {
+      "artist": "Tim Penner , Gai Barone",
+      "title": "Fade Away (Original Mix)",
+      "label": "Mango Alley",
+      "started_at": 1795920755.6189122,
+      "key": "5A",
+      "bpm": 123.0,
+      "deeper_states_play_count": 2,
+      "colours": {
+        "key": "#39e639",
+        "play_count": "#24f247",
+        "artist": "#50e6a5",
         "bpm": "#50e67a"
       }
     }
