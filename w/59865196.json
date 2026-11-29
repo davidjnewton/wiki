@@ -4,7 +4,7 @@
   "episode_ended": false,
   "episode_title": "DEEPER STATES EPISODE 443-444 36HR SPECIAL",
   "episode_started_at": 1795847200.5638728,
-  "updated_at": 1795955610,
+  "updated_at": 1795955901,
   "tracks": [
     {
       "artist": "ID",
@@ -5628,6 +5628,21 @@
         "key": "#e639e6",
         "play_count": "#2424f2",
         "artist": "#a0e650",
+        "bpm": "#50e67a"
+      }
+    },
+    {
+      "artist": "Gabo Martin",
+      "title": "Drifted Realms",
+      "label": "Mango Alley",
+      "started_at": 1795955901.5653763,
+      "key": "2B",
+      "bpm": 123.0004,
+      "deeper_states_play_count": 1,
+      "colours": {
+        "key": "#e6b27e",
+        "play_count": "#24f2d2",
+        "artist": "#e65093",
         "bpm": "#50e67a"
       }
     }
