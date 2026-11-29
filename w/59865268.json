@@ -4,7 +4,7 @@
   "episode_ended": false,
   "episode_title": "DEEPER STATES EPISODE 443-444 36HR SPECIAL",
   "episode_started_at": 1795847200.5638728,
-  "updated_at": 1795957485,
+  "updated_at": 1795958040,
   "tracks": [
     {
       "artist": "ID",
@@ -5733,6 +5733,36 @@
         "key": "#e68f39",
         "play_count": "#24f247",
         "artist": "#e6cd50",
+        "bpm": "#50e67a"
+      }
+    },
+    {
+      "artist": "Alchemyst SL",
+      "title": "Infected (MOB (LB) Remix)",
+      "label": "Kodai",
+      "started_at": 1795957737.787513,
+      "key": "2A",
+      "bpm": 123.0004,
+      "deeper_states_play_count": 1,
+      "colours": {
+        "key": "#e68f39",
+        "play_count": "#24f2d2",
+        "artist": "#5a50e6",
+        "bpm": "#50e67a"
+      }
+    },
+    {
+      "artist": "Maze 28",
+      "title": "Superbloom (Original Mix)",
+      "label": "Meanwhile",
+      "started_at": 1795958040.8263001,
+      "key": "2A",
+      "bpm": 123.0004,
+      "deeper_states_play_count": 1,
+      "colours": {
+        "key": "#e68f39",
+        "play_count": "#24f2d2",
+        "artist": "#e68250",
         "bpm": "#50e67a"
       }
     }
