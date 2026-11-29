@@ -4,7 +4,7 @@
   "episode_ended": false,
   "episode_title": "DEEPER STATES EPISODE 443-444 36HR SPECIAL",
   "episode_started_at": 1795847200.5638728,
-  "updated_at": 1795970984,
+  "updated_at": 1795971245,
   "tracks": [
     {
       "artist": "ID",
@@ -6438,6 +6438,21 @@
         "key": "#e67ee6",
         "play_count": "#24f247",
         "artist": "#e65087",
+        "bpm": "#50e674"
+      }
+    },
+    {
+      "artist": "D Akkord",
+      "title": "Dream Factory (David J Newton Remix)",
+      "label": "Future Avenue",
+      "started_at": 1795971245.2668507,
+      "key": "11A",
+      "bpm": 124.0252,
+      "deeper_states_play_count": 0,
+      "colours": {
+        "key": "#e639e6",
+        "play_count": "#2424f2",
+        "artist": "#cfe650",
         "bpm": "#50e674"
       }
     }
