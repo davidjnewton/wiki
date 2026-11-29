@@ -4,7 +4,7 @@
   "episode_ended": false,
   "episode_title": "DEEPER STATES EPISODE 443-444 36HR SPECIAL",
   "episode_started_at": 1795847200.5638728,
-  "updated_at": 1795928538,
+  "updated_at": 1795928772,
   "tracks": [
     {
       "artist": "ID",
@@ -4248,6 +4248,21 @@
         "key": "#39e6e6",
         "play_count": "#24f247",
         "artist": "#e650cf",
+        "bpm": "#50e67a"
+      }
+    },
+    {
+      "artist": "Tryger",
+      "title": "Ursa Major (Kebin Van Reeken Extended Remix)",
+      "label": "SkyTop",
+      "started_at": 1795928772.5303483,
+      "key": "7A",
+      "bpm": 123.0004,
+      "deeper_states_play_count": 2,
+      "colours": {
+        "key": "#39e6e6",
+        "play_count": "#24f247",
+        "artist": "#e6be50",
         "bpm": "#50e67a"
       }
     }
