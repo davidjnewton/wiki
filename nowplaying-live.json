@@ -4,7 +4,7 @@
   "episode_ended": false,
   "episode_title": "DEEPER STATES EPISODE 443-444 36HR SPECIAL",
   "episode_started_at": 1795847200.5638728,
-  "updated_at": 1795915072,
+  "updated_at": 1795915388,
   "tracks": [
     {
       "artist": "ID",
@@ -3543,6 +3543,21 @@
         "key": "#e6e639",
         "play_count": "#b1f224",
         "artist": "#e65087",
+        "bpm": "#50e680"
+      }
+    },
+    {
+      "artist": "Pablo Fierro",
+      "title": "Tesseract",
+      "label": "We're Here",
+      "started_at": 1795915388.0185187,
+      "key": "3A",
+      "bpm": 121.9914,
+      "deeper_states_play_count": 0,
+      "colours": {
+        "key": "#e6e639",
+        "play_count": "#2424f2",
+        "artist": "#50e67b",
         "bpm": "#50e680"
       }
     }
