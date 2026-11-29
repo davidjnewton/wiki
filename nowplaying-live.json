@@ -4,7 +4,7 @@
   "episode_ended": false,
   "episode_title": "DEEPER STATES EPISODE 443-444 36HR SPECIAL",
   "episode_started_at": 1795847200.5638728,
-  "updated_at": 1795937704,
+  "updated_at": 1795937953,
   "tracks": [
     {
       "artist": "ID",
@@ -4728,6 +4728,21 @@
         "key": "#39e68f",
         "play_count": "#65f224",
         "artist": "#aa50e6",
+        "bpm": "#50e680"
+      }
+    },
+    {
+      "artist": "Dowden",
+      "title": "Pacifist",
+      "label": "Mango Alley",
+      "started_at": 1795937953.496375,
+      "key": "9B",
+      "bpm": 121.9922,
+      "deeper_states_play_count": 1,
+      "colours": {
+        "key": "#7e7ee6",
+        "play_count": "#24f2d2",
+        "artist": "#50e691",
         "bpm": "#50e680"
       }
     }
