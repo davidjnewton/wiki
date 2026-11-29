@@ -4,7 +4,7 @@
   "episode_ended": false,
   "episode_title": "DEEPER STATES EPISODE 443-444 36HR SPECIAL",
   "episode_started_at": 1795847200.5638728,
-  "updated_at": 1795952985,
+  "updated_at": 1795953354,
   "tracks": [
     {
       "artist": "ID",
@@ -5494,6 +5494,21 @@
         "play_count": "#65f224",
         "artist": "#82e650",
         "bpm": "#50e686"
+      }
+    },
+    {
+      "artist": "Basil O'Glue & Nomas",
+      "title": "The Blessing",
+      "label": "Mango Alley",
+      "started_at": 1795953354.2827122,
+      "key": "11A",
+      "bpm": 121.9914,
+      "deeper_states_play_count": 2,
+      "colours": {
+        "key": "#e639e6",
+        "play_count": "#24f247",
+        "artist": "#e68e50",
+        "bpm": "#50e680"
       }
     }
   ],
