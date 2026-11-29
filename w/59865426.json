@@ -4,7 +4,7 @@
   "episode_ended": false,
   "episode_title": "DEEPER STATES EPISODE 443-444 36HR SPECIAL",
   "episode_started_at": 1795847200.5638728,
-  "updated_at": 1795962454,
+  "updated_at": 1795962808,
   "tracks": [
     {
       "artist": "ID",
@@ -5988,6 +5988,21 @@
         "key": "#39e68f",
         "play_count": "#24f247",
         "artist": "#e6a750",
+        "bpm": "#50e680"
+      }
+    },
+    {
+      "artist": "Patch Park",
+      "title": "Silenced By The Diva (Sean Harvey Remix)",
+      "label": "Secret Village",
+      "started_at": 1795962808.3419743,
+      "key": "6A",
+      "bpm": 121.9914,
+      "deeper_states_play_count": 3,
+      "colours": {
+        "key": "#39e68f",
+        "play_count": "#65f224",
+        "artist": "#e650d2",
         "bpm": "#50e680"
       }
     }
