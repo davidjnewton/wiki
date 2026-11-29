@@ -4,7 +4,7 @@
   "episode_ended": false,
   "episode_title": "DEEPER STATES EPISODE 443-444 36HR SPECIAL",
   "episode_started_at": 1795847200.5638728,
-  "updated_at": 1795954182,
+  "updated_at": 1795954452,
   "tracks": [
     {
       "artist": "ID",
@@ -5553,6 +5553,21 @@
         "key": "#e639e6",
         "play_count": "#2424f2",
         "artist": "#5050e6",
+        "bpm": "#50e67a"
+      }
+    },
+    {
+      "artist": "Matias Delongaro",
+      "title": "Fragments (Mind Echoes Remix)",
+      "label": "Kodai",
+      "started_at": 1795954452.4068153,
+      "key": "11A",
+      "bpm": 122.99999999999999,
+      "deeper_states_play_count": 4,
+      "colours": {
+        "key": "#e639e6",
+        "play_count": "#b1f224",
+        "artist": "#e6ac50",
         "bpm": "#50e67a"
       }
     }
