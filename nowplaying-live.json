@@ -4,7 +4,7 @@
   "episode_ended": false,
   "episode_title": "DEEPER STATES EPISODE 443-444 36HR SPECIAL",
   "episode_started_at": 1795847200.5638728,
-  "updated_at": 1795959832,
+  "updated_at": 1795960096,
   "tracks": [
     {
       "artist": "ID",
@@ -5853,6 +5853,21 @@
         "key": "#e6e639",
         "play_count": "#24f247",
         "artist": "#e65071",
+        "bpm": "#50e67a"
+      }
+    },
+    {
+      "artist": "The Wash",
+      "title": "Clusterfuck (Greenage Remix)",
+      "label": "Mango Alley",
+      "started_at": 1795960096.0491228,
+      "key": "6B",
+      "bpm": 122.976,
+      "deeper_states_play_count": 1,
+      "colours": {
+        "key": "#7ee6b2",
+        "play_count": "#24f2d2",
+        "artist": "#50e653",
         "bpm": "#50e67a"
       }
     }
