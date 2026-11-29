@@ -4,7 +4,7 @@
   "episode_ended": false,
   "episode_title": "DEEPER STATES EPISODE 443-444 36HR SPECIAL",
   "episode_started_at": 1795847200.5638728,
-  "updated_at": 1795922117,
+  "updated_at": 1795922387,
   "tracks": [
     {
       "artist": "ID",
@@ -3919,6 +3919,21 @@
         "play_count": "#24f2d2",
         "artist": "#dc50e6",
         "bpm": "#50e680"
+      }
+    },
+    {
+      "artist": "Gowzer",
+      "title": "Drift Line (Original Mix)",
+      "label": "Tradeston",
+      "started_at": 1795922387.80782,
+      "key": "5A",
+      "bpm": 123.97500000000001,
+      "deeper_states_play_count": 1,
+      "colours": {
+        "key": "#39e639",
+        "play_count": "#24f2d2",
+        "artist": "#50e6dc",
+        "bpm": "#50e674"
       }
     }
   ],
