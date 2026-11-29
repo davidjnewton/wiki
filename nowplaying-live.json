@@ -4,7 +4,7 @@
   "episode_ended": false,
   "episode_title": "DEEPER STATES EPISODE 443-444 36HR SPECIAL",
   "episode_started_at": 1795847200.5638728,
-  "updated_at": 1795965709,
+  "updated_at": 1795965967,
   "tracks": [
     {
       "artist": "ID",
@@ -6168,6 +6168,21 @@
         "key": "#39e68f",
         "play_count": "#65f224",
         "artist": "#e6c850",
+        "bpm": "#50e67a"
+      }
+    },
+    {
+      "artist": "Ellroy",
+      "title": "Amaretto (Original Mix)",
+      "label": "Movement",
+      "started_at": 1795965967.7105515,
+      "key": "6A",
+      "bpm": 123.0,
+      "deeper_states_play_count": 0,
+      "colours": {
+        "key": "#39e68f",
+        "play_count": "#2424f2",
+        "artist": "#8a50e6",
         "bpm": "#50e67a"
       }
     }
