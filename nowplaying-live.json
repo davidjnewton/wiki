@@ -4,7 +4,7 @@
   "episode_ended": false,
   "episode_title": "DEEPER STATES EPISODE 443-444 36HR SPECIAL",
   "episode_started_at": 1795847200.5638728,
-  "updated_at": 1795944125,
+  "updated_at": 1795944431,
   "tracks": [
     {
       "artist": "ID",
@@ -5058,6 +5058,21 @@
         "key": "#e68f39",
         "play_count": "#24f2d2",
         "artist": "#bb50e6",
+        "bpm": "#50e67a"
+      }
+    },
+    {
+      "artist": "Ivan Aliaga",
+      "title": "Blue Shade (EMPHI Remix)",
+      "label": "Mango Alley",
+      "started_at": 1795944431.2636702,
+      "key": "2A",
+      "bpm": 122.99999999999999,
+      "deeper_states_play_count": 2,
+      "colours": {
+        "key": "#e68f39",
+        "play_count": "#24f247",
+        "artist": "#e66950",
         "bpm": "#50e67a"
       }
     }
