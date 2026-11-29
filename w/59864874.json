@@ -4,7 +4,7 @@
   "episode_ended": false,
   "episode_title": "DEEPER STATES EPISODE 443-444 36HR SPECIAL",
   "episode_started_at": 1795847200.5638728,
-  "updated_at": 1795945883,
+  "updated_at": 1795946237,
   "tracks": [
     {
       "artist": "ID",
@@ -5148,6 +5148,21 @@
         "key": "#e68f39",
         "play_count": "#24f247",
         "artist": "#50e6de",
+        "bpm": "#50e680"
+      }
+    },
+    {
+      "artist": "Maze 28",
+      "title": "Komodo (Original Mix)",
+      "label": "meanwhile",
+      "started_at": 1795946237.474115,
+      "key": "2A",
+      "bpm": 121.9922,
+      "deeper_states_play_count": 5,
+      "colours": {
+        "key": "#e68f39",
+        "play_count": "#f0f224",
+        "artist": "#e68250",
         "bpm": "#50e680"
       }
     }
