@@ -4,7 +4,7 @@
   "episode_ended": false,
   "episode_title": "DEEPER STATES EPISODE 443-444 36HR SPECIAL",
   "episode_started_at": 1795847200.5638728,
-  "updated_at": 1795926714,
+  "updated_at": 1795927005,
   "tracks": [
     {
       "artist": "ID",
@@ -4159,6 +4159,21 @@
         "play_count": "#24f2d2",
         "artist": "#50e676",
         "bpm": "#50e680"
+      }
+    },
+    {
+      "artist": "Derek Christopher",
+      "title": "Rip Current [3rd Avenue]",
+      "label": "Future Avenue",
+      "started_at": 1795927005.332107,
+      "key": "7A",
+      "bpm": 123.97500000000001,
+      "deeper_states_play_count": 1,
+      "colours": {
+        "key": "#39e6e6",
+        "play_count": "#24f2d2",
+        "artist": "#5080e6",
+        "bpm": "#50e674"
       }
     }
   ],
