@@ -4,7 +4,7 @@
   "episode_ended": false,
   "episode_title": "DEEPER STATES EPISODE 443-444 36HR SPECIAL",
   "episode_started_at": 1795847200.5638728,
-  "updated_at": 1795966846,
+  "updated_at": 1795967239,
   "tracks": [
     {
       "artist": "ID",
@@ -6228,6 +6228,21 @@
         "key": "#39e6e6",
         "play_count": "#24f2d2",
         "artist": "#50b4e6",
+        "bpm": "#50e67a"
+      }
+    },
+    {
+      "artist": "Dowden",
+      "title": "Lost Signal (Original Mix)",
+      "label": "Fleshtones",
+      "started_at": 1795967239.8613365,
+      "key": "7A",
+      "bpm": 123.00859999999999,
+      "deeper_states_play_count": 3,
+      "colours": {
+        "key": "#39e6e6",
+        "play_count": "#65f224",
+        "artist": "#50e691",
         "bpm": "#50e67a"
       }
     }
