@@ -4,7 +4,7 @@
   "episode_ended": false,
   "episode_title": "DEEPER STATES EPISODE 443-444 36HR SPECIAL",
   "episode_started_at": 1795847200.5638728,
-  "updated_at": 1795961512,
+  "updated_at": 1795961764,
   "tracks": [
     {
       "artist": "ID",
@@ -5944,6 +5944,21 @@
         "play_count": "#24f2d2",
         "artist": "#5f50e6",
         "bpm": "#50e67a"
+      }
+    },
+    {
+      "artist": "Luisiana",
+      "title": "Voise [Future Avenue]",
+      "label": "Future Avenue",
+      "started_at": 1795961764.2313957,
+      "key": "6A",
+      "bpm": 121.9922,
+      "deeper_states_play_count": 1,
+      "colours": {
+        "key": "#39e68f",
+        "play_count": "#24f2d2",
+        "artist": "#5fe650",
+        "bpm": "#50e680"
       }
     }
   ],
