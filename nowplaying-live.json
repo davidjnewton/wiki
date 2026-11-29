@@ -4,7 +4,7 @@
   "episode_ended": false,
   "episode_title": "DEEPER STATES EPISODE 443-444 36HR SPECIAL",
   "episode_started_at": 1795847200.5638728,
-  "updated_at": 1795914475,
+  "updated_at": 1795914787,
   "tracks": [
     {
       "artist": "ID",
@@ -3513,6 +3513,21 @@
         "key": "#e6e639",
         "play_count": "#24f2d2",
         "artist": "#50ace6",
+        "bpm": "#50e67a"
+      }
+    },
+    {
+      "artist": "Moodfreak",
+      "title": "Hook Agenda (Felix E Remix)",
+      "label": "Grey Bar Hotel",
+      "started_at": 1795914787.959625,
+      "key": "3A",
+      "bpm": 123.0004,
+      "deeper_states_play_count": 1,
+      "colours": {
+        "key": "#e6e639",
+        "play_count": "#24f2d2",
+        "artist": "#e65067",
         "bpm": "#50e67a"
       }
     }
