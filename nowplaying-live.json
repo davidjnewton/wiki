@@ -4,7 +4,7 @@
   "episode_ended": false,
   "episode_title": "DEEPER STATES EPISODE 443-444 36HR SPECIAL",
   "episode_started_at": 1795847200.5638728,
-  "updated_at": 1795969496,
+  "updated_at": 1795969754,
   "tracks": [
     {
       "artist": "ID",
@@ -6363,6 +6363,21 @@
         "key": "#398fe6",
         "play_count": "#f26924",
         "artist": "#e65071",
+        "bpm": "#50e674"
+      }
+    },
+    {
+      "artist": "Thomas Gandey, Aiwaska",
+      "title": "Lucid Dreams (Extended Mix)",
+      "label": "Get Physical Music",
+      "started_at": 1795969754.1141725,
+      "key": "8A",
+      "bpm": 124.0252,
+      "deeper_states_play_count": 5,
+      "colours": {
+        "key": "#398fe6",
+        "play_count": "#f0f224",
+        "artist": "#5078e6",
         "bpm": "#50e674"
       }
     }
