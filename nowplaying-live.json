@@ -4,7 +4,7 @@
   "episode_ended": false,
   "episode_title": "DEEPER STATES EPISODE 443-444 36HR SPECIAL",
   "episode_started_at": 1795847200.5638728,
-  "updated_at": 1795924146,
+  "updated_at": 1795924482,
   "tracks": [
     {
       "artist": "ID",
@@ -4023,6 +4023,21 @@
         "key": "#39e68f",
         "play_count": "#2424f2",
         "artist": "#e6aa50",
+        "bpm": "#50e67a"
+      }
+    },
+    {
+      "artist": "Nicolas Petracca",
+      "title": "Flow Lights (Original Mix)",
+      "label": "Reminiscense Recordings",
+      "started_at": 1795924482.0398676,
+      "key": "6A",
+      "bpm": 123.0,
+      "deeper_states_play_count": 7,
+      "colours": {
+        "key": "#39e68f",
+        "play_count": "#f29224",
+        "artist": "#dce650",
         "bpm": "#50e67a"
       }
     }
