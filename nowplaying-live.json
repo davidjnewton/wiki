@@ -4,7 +4,7 @@
   "episode_ended": false,
   "episode_title": "DEEPER STATES EPISODE 443-444 36HR SPECIAL",
   "episode_started_at": 1795847200.5638728,
-  "updated_at": 1795952028,
+  "updated_at": 1795952442,
   "tracks": [
     {
       "artist": "ID",
@@ -5448,6 +5448,21 @@
         "key": "#39e68f",
         "play_count": "#65717b",
         "artist": "#65717b",
+        "bpm": "#50e686"
+      }
+    },
+    {
+      "artist": "Max Graham, Second Sine",
+      "title": "Heavy Fuel (Original Mix)",
+      "label": "YOMO",
+      "started_at": 1795952442.1764123,
+      "key": "6A",
+      "bpm": 121.0,
+      "deeper_states_play_count": 4,
+      "colours": {
+        "key": "#39e68f",
+        "play_count": "#b1f224",
+        "artist": "#5fe650",
         "bpm": "#50e686"
       }
     }
