@@ -4,7 +4,7 @@
   "episode_ended": false,
   "episode_title": "DEEPER STATES EPISODE 443-444 36HR SPECIAL",
   "episode_started_at": 1795847200.5638728,
-  "updated_at": 1795964905,
+  "updated_at": 1795965430,
   "tracks": [
     {
       "artist": "ID",
@@ -6123,6 +6123,36 @@
         "key": "#39e68f",
         "play_count": "#2424f2",
         "artist": "#7be650",
+        "bpm": "#50e67a"
+      }
+    },
+    {
+      "artist": "Seyah",
+      "title": "Horizon (Kebin Van Reeken Remix)",
+      "label": "Mango Alley",
+      "started_at": 1795965136.6064878,
+      "key": "6A",
+      "bpm": 123.0,
+      "deeper_states_play_count": 1,
+      "colours": {
+        "key": "#39e68f",
+        "play_count": "#24f2d2",
+        "artist": "#50e67d",
+        "bpm": "#50e67a"
+      }
+    },
+    {
+      "artist": "K Loveski, IGCI\u00d8",
+      "title": "Vortexo (Original Mix)",
+      "label": "Magnitude",
+      "started_at": 1795965430.6438923,
+      "key": "6A",
+      "bpm": 123.0004,
+      "deeper_states_play_count": 4,
+      "colours": {
+        "key": "#39e68f",
+        "play_count": "#b1f224",
+        "artist": "#50e6a5",
         "bpm": "#50e67a"
       }
     }
