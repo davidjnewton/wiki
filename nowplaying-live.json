@@ -4,7 +4,7 @@
   "episode_ended": false,
   "episode_title": "DEEPER STATES EPISODE 443-444 36HR SPECIAL",
   "episode_started_at": 1795847200.5638728,
-  "updated_at": 1795966594,
+  "updated_at": 1795966846,
   "tracks": [
     {
       "artist": "ID",
@@ -6213,6 +6213,21 @@
         "key": "#39e6e6",
         "play_count": "#24f2d2",
         "artist": "#e6bb50",
+        "bpm": "#50e67a"
+      }
+    },
+    {
+      "artist": "Pete B, Doug Crawford",
+      "title": "The Grid (Original Mix)",
+      "label": "Zero Tolerance",
+      "started_at": 1795966846.8123064,
+      "key": "7A",
+      "bpm": 123.008,
+      "deeper_states_play_count": 1,
+      "colours": {
+        "key": "#39e6e6",
+        "play_count": "#24f2d2",
+        "artist": "#50b4e6",
         "bpm": "#50e67a"
       }
     }
