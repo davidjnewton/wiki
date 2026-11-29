@@ -4,7 +4,7 @@
   "episode_ended": false,
   "episode_title": "DEEPER STATES EPISODE 443-444 36HR SPECIAL",
   "episode_started_at": 1795847200.5638728,
-  "updated_at": 1795955034,
+  "updated_at": 1795955316,
   "tracks": [
     {
       "artist": "ID",
@@ -5598,6 +5598,21 @@
         "key": "#e639e6",
         "play_count": "#24f2d2",
         "artist": "#a050e6",
+        "bpm": "#50e67a"
+      }
+    },
+    {
+      "artist": "Hobin Rude",
+      "title": "Low Light Memory",
+      "label": "Mango Alley",
+      "started_at": 1795955316.4954321,
+      "key": "11A",
+      "bpm": 123.00859999999999,
+      "deeper_states_play_count": 2,
+      "colours": {
+        "key": "#e639e6",
+        "play_count": "#24f247",
+        "artist": "#e6e150",
         "bpm": "#50e67a"
       }
     }
