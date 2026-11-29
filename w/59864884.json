@@ -4,7 +4,7 @@
   "episode_ended": false,
   "episode_title": "DEEPER STATES EPISODE 443-444 36HR SPECIAL",
   "episode_started_at": 1795847200.5638728,
-  "updated_at": 1795946237,
+  "updated_at": 1795946534,
   "tracks": [
     {
       "artist": "ID",
@@ -5163,6 +5163,21 @@
         "key": "#e68f39",
         "play_count": "#f0f224",
         "artist": "#e68250",
+        "bpm": "#50e680"
+      }
+    },
+    {
+      "artist": "Gorge",
+      "title": "Aoko (Extended Mix)",
+      "label": "Deepalma",
+      "started_at": 1795946534.5034623,
+      "key": "2A",
+      "bpm": 122.0,
+      "deeper_states_play_count": 7,
+      "colours": {
+        "key": "#e68f39",
+        "play_count": "#f29224",
+        "artist": "#50e6d7",
         "bpm": "#50e680"
       }
     }
