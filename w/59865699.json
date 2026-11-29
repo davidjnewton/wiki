@@ -4,7 +4,7 @@
   "episode_ended": false,
   "episode_title": "DEEPER STATES EPISODE 443-444 36HR SPECIAL",
   "episode_started_at": 1795847200.5638728,
-  "updated_at": 1795970645,
+  "updated_at": 1795970984,
   "tracks": [
     {
       "artist": "ID",
@@ -6423,6 +6423,21 @@
         "key": "#e67ee6",
         "play_count": "#65f224",
         "artist": "#80e650",
+        "bpm": "#50e674"
+      }
+    },
+    {
+      "artist": "Analog Jungs",
+      "title": "Namaste (Imran Khan Remix)",
+      "label": "Mango Alley",
+      "started_at": 1795970984.2362885,
+      "key": "11B",
+      "bpm": 124.0086,
+      "deeper_states_play_count": 2,
+      "colours": {
+        "key": "#e67ee6",
+        "play_count": "#24f247",
+        "artist": "#e65087",
         "bpm": "#50e674"
       }
     }
