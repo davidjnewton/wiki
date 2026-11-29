@@ -4,7 +4,7 @@
   "episode_ended": false,
   "episode_title": "DEEPER STATES EPISODE 443-444 36HR SPECIAL",
   "episode_started_at": 1795847200.5638728,
-  "updated_at": 1795959006,
+  "updated_at": 1795959534,
   "tracks": [
     {
       "artist": "ID",
@@ -5808,6 +5808,36 @@
         "key": "#e68f39",
         "play_count": "#24f2d2",
         "artist": "#e6a250",
+        "bpm": "#50e67a"
+      }
+    },
+    {
+      "artist": "Mike Hiratzka",
+      "title": "Melodia (Forty Cats & Dowden Remix)",
+      "label": "Mango Alley",
+      "started_at": 1795959255.95706,
+      "key": "2A",
+      "bpm": 123.00859999999999,
+      "deeper_states_play_count": 1,
+      "colours": {
+        "key": "#e68f39",
+        "play_count": "#24f2d2",
+        "artist": "#bbe650",
+        "bpm": "#50e67a"
+      }
+    },
+    {
+      "artist": "DIGITAL MESS & MEETIN MOLLY",
+      "title": "Binauraler",
+      "label": "Mango Alley",
+      "started_at": 1795959534.979647,
+      "key": "2A",
+      "bpm": 122.976,
+      "deeper_states_play_count": 1,
+      "colours": {
+        "key": "#e68f39",
+        "play_count": "#24f2d2",
+        "artist": "#5085e6",
         "bpm": "#50e67a"
       }
     }
