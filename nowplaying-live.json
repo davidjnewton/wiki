@@ -4,7 +4,7 @@
   "episode_ended": false,
   "episode_title": "DEEPER STATES EPISODE 443-444 36HR SPECIAL",
   "episode_started_at": 1795847200.5638728,
-  "updated_at": 1795953354,
+  "updated_at": 1795953642,
   "tracks": [
     {
       "artist": "ID",
@@ -5509,6 +5509,21 @@
         "play_count": "#24f247",
         "artist": "#e68e50",
         "bpm": "#50e680"
+      }
+    },
+    {
+      "artist": "VieL",
+      "title": "Fearless (Original Mix)",
+      "label": "Nordic Voyage",
+      "started_at": 1795953642.3164341,
+      "key": "11A",
+      "bpm": 123.0,
+      "deeper_states_play_count": 11,
+      "colours": {
+        "key": "#e639e6",
+        "play_count": "#f22424",
+        "artist": "#8ae650",
+        "bpm": "#50e67a"
       }
     }
   ],
