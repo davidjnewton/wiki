@@ -4,7 +4,7 @@
   "episode_ended": false,
   "episode_title": "DEEPER STATES EPISODE 443-444 36HR SPECIAL",
   "episode_started_at": 1795847200.5638728,
-  "updated_at": 1795971587,
+  "updated_at": 1795971926,
   "tracks": [
     {
       "artist": "ID",
@@ -6468,6 +6468,21 @@
         "key": "#e639e6",
         "play_count": "#65717b",
         "artist": "#65717b",
+        "bpm": "#50e674"
+      }
+    },
+    {
+      "artist": "Kasey Taylor, Gai Barone",
+      "title": "Mysterious Madness (Gai Barone Remix)",
+      "label": "Vapour Recordings",
+      "started_at": 1795971926.3461685,
+      "key": "11A",
+      "bpm": 124.0086,
+      "deeper_states_play_count": 0,
+      "colours": {
+        "key": "#e639e6",
+        "play_count": "#2424f2",
+        "artist": "#5067e6",
         "bpm": "#50e674"
       }
     }
