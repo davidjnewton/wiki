@@ -4,7 +4,7 @@
   "episode_ended": false,
   "episode_title": "DEEPER STATES EPISODE 443-444 36HR SPECIAL",
   "episode_started_at": 1795847200.5638728,
-  "updated_at": 1795939684,
+  "updated_at": 1795939993,
   "tracks": [
     {
       "artist": "ID",
@@ -4833,6 +4833,21 @@
         "key": "#3939e6",
         "play_count": "#24f247",
         "artist": "#78e650",
+        "bpm": "#50e680"
+      }
+    },
+    {
+      "artist": "Analog Jungs",
+      "title": "Namaste",
+      "label": "Mango Alley",
+      "started_at": 1795939993.74231,
+      "key": "9A",
+      "bpm": 121.9922,
+      "deeper_states_play_count": 1,
+      "colours": {
+        "key": "#3939e6",
+        "play_count": "#24f2d2",
+        "artist": "#e65087",
         "bpm": "#50e680"
       }
     }
