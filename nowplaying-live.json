@@ -4,7 +4,7 @@
   "episode_ended": false,
   "episode_title": "DEEPER STATES EPISODE 443-444 36HR SPECIAL",
   "episode_started_at": 1795847200.5638728,
-  "updated_at": 1795948889,
+  "updated_at": 1795949189,
   "tracks": [
     {
       "artist": "ID",
@@ -5298,6 +5298,21 @@
         "key": "#8fe639",
         "play_count": "#24f247",
         "artist": "#50e664",
+        "bpm": "#50e67a"
+      }
+    },
+    {
+      "artist": "Michael A",
+      "title": "Equilateral (Original Mix)",
+      "label": "Protagonist",
+      "started_at": 1795949189.823576,
+      "key": "4A",
+      "bpm": 123.0004,
+      "deeper_states_play_count": 2,
+      "colours": {
+        "key": "#8fe639",
+        "play_count": "#24f247",
+        "artist": "#508ee6",
         "bpm": "#50e67a"
       }
     }
