@@ -4,7 +4,7 @@
   "episode_ended": false,
   "episode_title": "DEEPER STATES EPISODE 443-444 36HR SPECIAL",
   "episode_started_at": 1795847200.5638728,
-  "updated_at": 1795958040,
+  "updated_at": 1795958325,
   "tracks": [
     {
       "artist": "ID",
@@ -5763,6 +5763,21 @@
         "key": "#e68f39",
         "play_count": "#24f2d2",
         "artist": "#e68250",
+        "bpm": "#50e67a"
+      }
+    },
+    {
+      "artist": "Das Pharaoh",
+      "title": "Fragments (Lavie Au Soleil & Oreiente Remix)",
+      "label": "Mango Alley",
+      "started_at": 1795958325.856203,
+      "key": "2A",
+      "bpm": 123.0004,
+      "deeper_states_play_count": 3,
+      "colours": {
+        "key": "#e68f39",
+        "play_count": "#65f224",
+        "artist": "#e650c5",
         "bpm": "#50e67a"
       }
     }
