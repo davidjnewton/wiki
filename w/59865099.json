@@ -4,7 +4,7 @@
   "episode_ended": false,
   "episode_title": "DEEPER STATES EPISODE 443-444 36HR SPECIAL",
   "episode_started_at": 1795847200.5638728,
-  "updated_at": 1795952721,
+  "updated_at": 1795952985,
   "tracks": [
     {
       "artist": "ID",
@@ -5478,6 +5478,21 @@
         "key": "#e639e6",
         "play_count": "#65717b",
         "artist": "#65717b",
+        "bpm": "#50e686"
+      }
+    },
+    {
+      "artist": "Doppel",
+      "title": "Dragon (Jamie Stevens Remix)",
+      "label": "Vapour",
+      "started_at": 1795952985.2355988,
+      "key": "11A",
+      "bpm": 121.032,
+      "deeper_states_play_count": 3,
+      "colours": {
+        "key": "#e639e6",
+        "play_count": "#65f224",
+        "artist": "#82e650",
         "bpm": "#50e686"
       }
     }
