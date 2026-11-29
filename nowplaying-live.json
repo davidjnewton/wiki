@@ -4,7 +4,7 @@
   "episode_ended": false,
   "episode_title": "DEEPER STATES EPISODE 443-444 36HR SPECIAL",
   "episode_started_at": 1795847200.5638728,
-  "updated_at": 1795931901,
+  "updated_at": 1795932144,
   "tracks": [
     {
       "artist": "ID",
@@ -4413,6 +4413,21 @@
         "key": "#398fe6",
         "play_count": "#65f224",
         "artist": "#5053e6",
+        "bpm": "#50e67a"
+      }
+    },
+    {
+      "artist": "LUNATIV",
+      "title": "Jakare (Extended Mix)",
+      "label": "Nightcolours",
+      "started_at": 1795932144.8736165,
+      "key": "8A",
+      "bpm": 123.0004,
+      "deeper_states_play_count": 8,
+      "colours": {
+        "key": "#398fe6",
+        "play_count": "#f26924",
+        "artist": "#5071e6",
         "bpm": "#50e67a"
       }
     }
