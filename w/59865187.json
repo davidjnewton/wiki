@@ -4,7 +4,7 @@
   "episode_ended": false,
   "episode_title": "DEEPER STATES EPISODE 443-444 36HR SPECIAL",
   "episode_started_at": 1795847200.5638728,
-  "updated_at": 1795955316,
+  "updated_at": 1795955610,
   "tracks": [
     {
       "artist": "ID",
@@ -5613,6 +5613,21 @@
         "key": "#e639e6",
         "play_count": "#24f247",
         "artist": "#e6e150",
+        "bpm": "#50e67a"
+      }
+    },
+    {
+      "artist": "F R A N F E S",
+      "title": "Valley of Neptune [3rd Avenue]",
+      "label": "3rd Avenue",
+      "started_at": 1795955610.5254383,
+      "key": "11A",
+      "bpm": 123.0004,
+      "deeper_states_play_count": 0,
+      "colours": {
+        "key": "#e639e6",
+        "play_count": "#2424f2",
+        "artist": "#a0e650",
         "bpm": "#50e67a"
       }
     }
