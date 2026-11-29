@@ -4,7 +4,7 @@
   "episode_ended": false,
   "episode_title": "DEEPER STATES EPISODE 443-444 36HR SPECIAL",
   "episode_started_at": 1795847200.5638728,
-  "updated_at": 1795911646,
+  "updated_at": 1795911955,
   "tracks": [
     {
       "artist": "ID",
@@ -3363,6 +3363,21 @@
         "key": "#e68f39",
         "play_count": "#24f2d2",
         "artist": "#cf50e6",
+        "bpm": "#50e67a"
+      }
+    },
+    {
+      "artist": "Reboot",
+      "title": "Lind (Original Mix)",
+      "label": "Cecille",
+      "started_at": 1795911955.6423876,
+      "key": "2A",
+      "bpm": 122.975,
+      "deeper_states_play_count": 7,
+      "colours": {
+        "key": "#e68f39",
+        "play_count": "#f29224",
+        "artist": "#50e662",
         "bpm": "#50e67a"
       }
     }
