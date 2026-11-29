@@ -4,7 +4,7 @@
   "episode_ended": false,
   "episode_title": "DEEPER STATES EPISODE 443-444 36HR SPECIAL",
   "episode_started_at": 1795847200.5638728,
-  "updated_at": 1795976606,
+  "updated_at": 1795976891,
   "tracks": [
     {
       "artist": "ID",
@@ -6708,6 +6708,21 @@
         "key": "#3939e6",
         "play_count": "#65717b",
         "artist": "#65717b",
+        "bpm": "#50e674"
+      }
+    },
+    {
+      "artist": "Tom Banner",
+      "title": "Begin Again (Extended Mix)",
+      "label": "Musique de Lune",
+      "started_at": 1795976891.9175475,
+      "key": "4A",
+      "bpm": 124.03200000000001,
+      "deeper_states_play_count": 7,
+      "colours": {
+        "key": "#8fe639",
+        "play_count": "#f29224",
+        "artist": "#50e6d2",
         "bpm": "#50e674"
       }
     }
