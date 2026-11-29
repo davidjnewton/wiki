@@ -4,7 +4,7 @@
   "episode_ended": false,
   "episode_title": "DEEPER STATES EPISODE 443-444 36HR SPECIAL",
   "episode_started_at": 1795847200.5638728,
-  "updated_at": 1795915388,
+  "updated_at": 1795915838,
   "tracks": [
     {
       "artist": "ID",
@@ -3558,6 +3558,36 @@
         "key": "#e6e639",
         "play_count": "#2424f2",
         "artist": "#50e67b",
+        "bpm": "#50e680"
+      }
+    },
+    {
+      "artist": "Gabriel I, Rawbach ",
+      "title": "Lost Sense (Original Mix)",
+      "label": "Balance Music",
+      "started_at": 1795915568.0398705,
+      "key": "3A",
+      "bpm": 121.9922,
+      "deeper_states_play_count": 2,
+      "colours": {
+        "key": "#e6e639",
+        "play_count": "#24f247",
+        "artist": "#8ae650",
+        "bpm": "#50e680"
+      }
+    },
+    {
+      "artist": "Sebjak, Layer J",
+      "title": "Where Are They (Original Mix)",
+      "label": "Bibliotheque",
+      "started_at": 1795915838.0736144,
+      "key": "3A",
+      "bpm": 121.9914,
+      "deeper_states_play_count": 5,
+      "colours": {
+        "key": "#e6e639",
+        "play_count": "#f0f224",
+        "artist": "#bb50e6",
         "bpm": "#50e680"
       }
     }
