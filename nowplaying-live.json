@@ -4,7 +4,7 @@
   "episode_ended": false,
   "episode_title": "DEEPER STATES EPISODE 443-444 36HR SPECIAL",
   "episode_started_at": 1795847200.5638728,
-  "updated_at": 1795975580,
+  "updated_at": 1795976009,
   "tracks": [
     {
       "artist": "ID",
@@ -6663,6 +6663,21 @@
         "key": "#8fe639",
         "play_count": "#24f247",
         "artist": "#9850e6",
+        "bpm": "#50e674"
+      }
+    },
+    {
+      "artist": "ID",
+      "title": "ID",
+      "label": "",
+      "started_at": 1795976009.8310165,
+      "key": "7B",
+      "bpm": 124.0252,
+      "deeper_states_play_count": null,
+      "colours": {
+        "key": "#7ee6e6",
+        "play_count": "#65717b",
+        "artist": "#65717b",
         "bpm": "#50e674"
       }
     }
