@@ -4,7 +4,7 @@
   "episode_ended": false,
   "episode_title": "DEEPER STATES EPISODE 443-444 36HR SPECIAL",
   "episode_started_at": 1795847200.5638728,
-  "updated_at": 1795929333,
+  "updated_at": 1795929648,
   "tracks": [
     {
       "artist": "ID",
@@ -4293,6 +4293,21 @@
         "key": "#398fe6",
         "play_count": "#24f247",
         "artist": "#7be650",
+        "bpm": "#50e67a"
+      }
+    },
+    {
+      "artist": "Gai Barone, Luke Brancaccio",
+      "title": "Silvia's Calling  (Artche Remix)",
+      "label": "Music To Die For",
+      "started_at": 1795929648.6304088,
+      "key": "8A",
+      "bpm": 123.0,
+      "deeper_states_play_count": 3,
+      "colours": {
+        "key": "#398fe6",
+        "play_count": "#65f224",
+        "artist": "#5f50e6",
         "bpm": "#50e67a"
       }
     }
