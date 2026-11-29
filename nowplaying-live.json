@@ -4,7 +4,7 @@
   "episode_ended": false,
   "episode_title": "DEEPER STATES EPISODE 443-444 36HR SPECIAL",
   "episode_started_at": 1795847200.5638728,
-  "updated_at": 1795932993,
+  "updated_at": 1795933327,
   "tracks": [
     {
       "artist": "ID",
@@ -4474,6 +4474,21 @@
         "play_count": "#24f2d2",
         "artist": "#50e682",
         "bpm": "#50e67a"
+      }
+    },
+    {
+      "artist": "Francisco Manrique",
+      "title": "The Fine Universe (Original Mix)",
+      "label": "Consapevole",
+      "started_at": 1795933326.9930491,
+      "key": "5A",
+      "bpm": 121.975,
+      "deeper_states_play_count": 3,
+      "colours": {
+        "key": "#39e639",
+        "play_count": "#65f224",
+        "artist": "#e6505f",
+        "bpm": "#50e680"
       }
     }
   ],
