@@ -4,7 +4,7 @@
   "episode_ended": false,
   "episode_title": "DEEPER STATES EPISODE 443-444 36HR SPECIAL",
   "episode_started_at": 1795847200.5638728,
-  "updated_at": 1795940710,
+  "updated_at": 1795941235,
   "tracks": [
     {
       "artist": "ID",
@@ -4879,6 +4879,36 @@
         "play_count": "#65f224",
         "artist": "#cde650",
         "bpm": "#50e67d"
+      }
+    },
+    {
+      "artist": "Golan Zocher, Gux Jimenez, Mango",
+      "title": "Only a Shadow (Dowden Remix)",
+      "label": "Mango Alley",
+      "started_at": 1795940914.8291383,
+      "key": "12A",
+      "bpm": 123.0,
+      "deeper_states_play_count": 1,
+      "colours": {
+        "key": "#e6398f",
+        "play_count": "#24f2d2",
+        "artist": "#50d4e6",
+        "bpm": "#50e67a"
+      }
+    },
+    {
+      "artist": "Jamie Stevens, Ivan Aliaga",
+      "title": "Catalano (Original Mix)",
+      "label": "Moments",
+      "started_at": 1795941235.8676975,
+      "key": "12A",
+      "bpm": 123.0004,
+      "deeper_states_play_count": 11,
+      "colours": {
+        "key": "#e6398f",
+        "play_count": "#f22424",
+        "artist": "#50e66e",
+        "bpm": "#50e67a"
       }
     }
   ],
