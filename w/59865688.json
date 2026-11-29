@@ -4,7 +4,7 @@
   "episode_ended": false,
   "episode_title": "DEEPER STATES EPISODE 443-444 36HR SPECIAL",
   "episode_started_at": 1795847200.5638728,
-  "updated_at": 1795970246,
+  "updated_at": 1795970645,
   "tracks": [
     {
       "artist": "ID",
@@ -6408,6 +6408,21 @@
         "key": "#e67ee6",
         "play_count": "#24f2d2",
         "artist": "#aae650",
+        "bpm": "#50e674"
+      }
+    },
+    {
+      "artist": "Taleman, Aler",
+      "title": "Sooperflow (Original Mix)",
+      "label": "Hoomidaas",
+      "started_at": 1795970645.2010684,
+      "key": "11B",
+      "bpm": 124.0252,
+      "deeper_states_play_count": 3,
+      "colours": {
+        "key": "#e67ee6",
+        "play_count": "#65f224",
+        "artist": "#80e650",
         "bpm": "#50e674"
       }
     }
