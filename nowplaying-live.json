@@ -4,7 +4,7 @@
   "episode_ended": false,
   "episode_title": "DEEPER STATES EPISODE 443-444 36HR SPECIAL",
   "episode_started_at": 1795847200.5638728,
-  "updated_at": 1795962994,
+  "updated_at": 1795963267,
   "tracks": [
     {
       "artist": "ID",
@@ -6019,6 +6019,21 @@
         "play_count": "#24f247",
         "artist": "#b4e650",
         "bpm": "#50e683"
+      }
+    },
+    {
+      "artist": "Gai Barone",
+      "title": "Limbic (Nicolas Viana Extended Remix)",
+      "label": "Univack",
+      "started_at": 1795963267.386299,
+      "key": "6A",
+      "bpm": 121.94160000000001,
+      "deeper_states_play_count": 4,
+      "colours": {
+        "key": "#39e68f",
+        "play_count": "#b1f224",
+        "artist": "#e6ac50",
+        "bpm": "#50e680"
       }
     }
   ],
