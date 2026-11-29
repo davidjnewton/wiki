@@ -4,7 +4,7 @@
   "episode_ended": false,
   "episode_title": "DEEPER STATES EPISODE 443-444 36HR SPECIAL",
   "episode_started_at": 1795847200.5638728,
-  "updated_at": 1795921778,
+  "updated_at": 1795922117,
   "tracks": [
     {
       "artist": "ID",
@@ -3903,6 +3903,21 @@
         "key": "#39e639",
         "play_count": "#2424f2",
         "artist": "#5d50e6",
+        "bpm": "#50e680"
+      }
+    },
+    {
+      "artist": "Ignacio Hernandez, Tato Seco",
+      "title": "Living Dead (Extended Mix)",
+      "label": "UV Noir",
+      "started_at": 1795922117.7733057,
+      "key": "5A",
+      "bpm": 122.0,
+      "deeper_states_play_count": 1,
+      "colours": {
+        "key": "#39e639",
+        "play_count": "#24f2d2",
+        "artist": "#dc50e6",
         "bpm": "#50e680"
       }
     }
