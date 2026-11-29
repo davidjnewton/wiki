@@ -4,7 +4,7 @@
   "episode_ended": false,
   "episode_title": "DEEPER STATES EPISODE 443-444 36HR SPECIAL",
   "episode_started_at": 1795847200.5638728,
-  "updated_at": 1795916381,
+  "updated_at": 1795916690,
   "tracks": [
     {
       "artist": "ID",
@@ -3618,6 +3618,21 @@
         "key": "#8fe639",
         "play_count": "#24f247",
         "artist": "#aae650",
+        "bpm": "#50e680"
+      }
+    },
+    {
+      "artist": "Monkey Safari",
+      "title": "Kami (Original Mix)",
+      "label": "Get Physical Music",
+      "started_at": 1795916690.1814008,
+      "key": "4A",
+      "bpm": 121.9914,
+      "deeper_states_play_count": 4,
+      "colours": {
+        "key": "#8fe639",
+        "play_count": "#b1f224",
+        "artist": "#5069e6",
         "bpm": "#50e680"
       }
     }
