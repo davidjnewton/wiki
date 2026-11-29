@@ -4,7 +4,7 @@
   "episode_ended": false,
   "episode_title": "DEEPER STATES EPISODE 443-444 36HR SPECIAL",
   "episode_started_at": 1795847200.5638728,
-  "updated_at": 1795919258,
+  "updated_at": 1795919564,
   "tracks": [
     {
       "artist": "ID",
@@ -3768,6 +3768,21 @@
         "key": "#39e639",
         "play_count": "#2424f2",
         "artist": "#50e6b4",
+        "bpm": "#50e67a"
+      }
+    },
+    {
+      "artist": "Heavy Side Function",
+      "title": "Insaaba [Future Avenue]",
+      "label": "Illegal Alien",
+      "started_at": 1795919564.4963257,
+      "key": "5A",
+      "bpm": 123.0004,
+      "deeper_states_play_count": 4,
+      "colours": {
+        "key": "#39e639",
+        "play_count": "#b1f224",
+        "artist": "#afe650",
         "bpm": "#50e67a"
       }
     }
