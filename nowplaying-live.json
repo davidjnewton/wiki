@@ -4,7 +4,7 @@
   "episode_ended": false,
   "episode_title": "DEEPER STATES EPISODE 443-444 36HR SPECIAL",
   "episode_started_at": 1795847200.5638728,
-  "updated_at": 1795918391,
+  "updated_at": 1795918733,
   "tracks": [
     {
       "artist": "ID",
@@ -3723,6 +3723,21 @@
         "key": "#39e639",
         "play_count": "#24f2d2",
         "artist": "#e650a0",
+        "bpm": "#50e67a"
+      }
+    },
+    {
+      "artist": "Nick Newman, Pedro Sanmartin",
+      "title": "Glimmer (Original Mix)",
+      "label": "Manual Deep",
+      "started_at": 1795918733.4061885,
+      "key": "5A",
+      "bpm": 123.0,
+      "deeper_states_play_count": 1,
+      "colours": {
+        "key": "#39e639",
+        "play_count": "#24f2d2",
+        "artist": "#e65073",
         "bpm": "#50e67a"
       }
     }
