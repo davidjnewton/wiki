@@ -4,7 +4,7 @@
   "episode_ended": false,
   "episode_title": "DEEPER STATES EPISODE 443-444 36HR SPECIAL",
   "episode_started_at": 1795847200.5638728,
-  "updated_at": 1795947722,
+  "updated_at": 1795947986,
   "tracks": [
     {
       "artist": "ID",
@@ -5238,6 +5238,21 @@
         "key": "#e6e639",
         "play_count": "#f2c024",
         "artist": "#e650a0",
+        "bpm": "#50e680"
+      }
+    },
+    {
+      "artist": "Serious Dancers",
+      "title": "Pulse Rush (Extended Mix)",
+      "label": "Univack",
+      "started_at": 1795947986.6768484,
+      "key": "3A",
+      "bpm": 122.0,
+      "deeper_states_play_count": 3,
+      "colours": {
+        "key": "#e6e639",
+        "play_count": "#65f224",
+        "artist": "#50e6aa",
         "bpm": "#50e680"
       }
     }
