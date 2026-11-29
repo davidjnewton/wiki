@@ -4,7 +4,7 @@
   "episode_ended": false,
   "episode_title": "DEEPER STATES EPISODE 443-444 36HR SPECIAL",
   "episode_started_at": 1795847200.5638728,
-  "updated_at": 1795935799,
+  "updated_at": 1795936096,
   "tracks": [
     {
       "artist": "ID",
@@ -4623,6 +4623,21 @@
         "key": "#39e68f",
         "play_count": "#65f224",
         "artist": "#e1e650",
+        "bpm": "#50e680"
+      }
+    },
+    {
+      "artist": "Juan Deminicis",
+      "title": "The Observer (Original Mix)",
+      "label": "Soulsynth",
+      "started_at": 1795936096.2730055,
+      "key": "6A",
+      "bpm": 121.99199999999999,
+      "deeper_states_play_count": 9,
+      "colours": {
+        "key": "#39e68f",
+        "play_count": "#f24524",
+        "artist": "#e65082",
         "bpm": "#50e680"
       }
     }
