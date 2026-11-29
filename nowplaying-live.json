@@ -4,7 +4,7 @@
   "episode_ended": false,
   "episode_title": "DEEPER STATES EPISODE 443-444 36HR SPECIAL",
   "episode_started_at": 1795847200.5638728,
-  "updated_at": 1795927005,
+  "updated_at": 1795927332,
   "tracks": [
     {
       "artist": "ID",
@@ -4174,6 +4174,21 @@
         "play_count": "#24f2d2",
         "artist": "#5080e6",
         "bpm": "#50e674"
+      }
+    },
+    {
+      "artist": "Vadim Manko, Barych",
+      "title": "Nick (Original Mix)",
+      "label": "Future Avenue",
+      "started_at": 1795927332.369326,
+      "key": "7A",
+      "bpm": 121.96799999999999,
+      "deeper_states_play_count": 1,
+      "colours": {
+        "key": "#39e6e6",
+        "play_count": "#24f2d2",
+        "artist": "#5069e6",
+        "bpm": "#50e680"
       }
     }
   ],
