@@ -4,7 +4,7 @@
   "episode_ended": false,
   "episode_title": "DEEPER STATES EPISODE 443-444 36HR SPECIAL",
   "episode_started_at": 1795847200.5638728,
-  "updated_at": 1795956717,
+  "updated_at": 1795956969,
   "tracks": [
     {
       "artist": "ID",
@@ -5688,6 +5688,21 @@
         "key": "#e68f39",
         "play_count": "#2424f2",
         "artist": "#7350e6",
+        "bpm": "#50e67a"
+      }
+    },
+    {
+      "artist": "Kishi, Saudada",
+      "title": "Pericynthion (Remix) (Berdu Remix)",
+      "label": "South America Avenue",
+      "started_at": 1795956969.6770267,
+      "key": "2A",
+      "bpm": 123.0004,
+      "deeper_states_play_count": 2,
+      "colours": {
+        "key": "#e68f39",
+        "play_count": "#24f247",
+        "artist": "#e650ac",
         "bpm": "#50e67a"
       }
     }
