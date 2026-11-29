@@ -4,7 +4,7 @@
   "episode_ended": false,
   "episode_title": "DEEPER STATES EPISODE 443-444 36HR SPECIAL",
   "episode_started_at": 1795847200.5638728,
-  "updated_at": 1795922951,
+  "updated_at": 1795923335,
   "tracks": [
     {
       "artist": "ID",
@@ -3963,6 +3963,21 @@
         "key": "#39e68f",
         "play_count": "#24f2d2",
         "artist": "#e6509d",
+        "bpm": "#50e67a"
+      }
+    },
+    {
+      "artist": "FJL, DERK, Franco Giacusa",
+      "title": "Polaroid",
+      "label": "Mango Alley",
+      "started_at": 1795923335.9090047,
+      "key": "6A",
+      "bpm": 123.0,
+      "deeper_states_play_count": 1,
+      "colours": {
+        "key": "#39e68f",
+        "play_count": "#24f2d2",
+        "artist": "#b9e650",
         "bpm": "#50e67a"
       }
     }
