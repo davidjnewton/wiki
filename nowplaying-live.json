@@ -4,7 +4,7 @@
   "episode_ended": false,
   "episode_title": "DEEPER STATES EPISODE 443-444 36HR SPECIAL",
   "episode_started_at": 1795847200.5638728,
-  "updated_at": 1795973750,
+  "updated_at": 1795974074,
   "tracks": [
     {
       "artist": "ID",
@@ -6573,6 +6573,21 @@
         "key": "#e6b27e",
         "play_count": "#65717b",
         "artist": "#65717b",
+        "bpm": "#50e674"
+      }
+    },
+    {
+      "artist": "Kasey Taylor, Chris Meehan, Gai Barone ",
+      "title": "Simplicity (Remix) (Gai Barone Remix)",
+      "label": "Vapour",
+      "started_at": 1795974074.604566,
+      "key": "3B",
+      "bpm": 124.0248,
+      "deeper_states_play_count": 3,
+      "colours": {
+        "key": "#e6e67e",
+        "play_count": "#65f224",
+        "artist": "#50e691",
         "bpm": "#50e674"
       }
     }
