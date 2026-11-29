@@ -4,7 +4,7 @@
   "episode_ended": false,
   "episode_title": "DEEPER STATES EPISODE 443-444 36HR SPECIAL",
   "episode_started_at": 1795847200.5638728,
-  "updated_at": 1795974443,
+  "updated_at": 1795974797,
   "tracks": [
     {
       "artist": "ID",
@@ -6603,6 +6603,21 @@
         "key": "#b2e67e",
         "play_count": "#24f247",
         "artist": "#6ee650",
+        "bpm": "#50e674"
+      }
+    },
+    {
+      "artist": "Hall North",
+      "title": "Pilgrimage EP (Finding Our Way (Original Mix))",
+      "label": "Pro-B-Tech Records",
+      "started_at": 1795974797.690814,
+      "key": "4B",
+      "bpm": 124.0,
+      "deeper_states_play_count": 5,
+      "colours": {
+        "key": "#b2e67e",
+        "play_count": "#f0f224",
+        "artist": "#e65085",
         "bpm": "#50e674"
       }
     }
