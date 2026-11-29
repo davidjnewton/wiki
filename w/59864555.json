@@ -4,7 +4,7 @@
   "episode_ended": false,
   "episode_title": "DEEPER STATES EPISODE 443-444 36HR SPECIAL",
   "episode_started_at": 1795847200.5638728,
-  "updated_at": 1795936366,
+  "updated_at": 1795936669,
   "tracks": [
     {
       "artist": "ID",
@@ -4653,6 +4653,21 @@
         "key": "#39e68f",
         "play_count": "#65f224",
         "artist": "#5053e6",
+        "bpm": "#50e680"
+      }
+    },
+    {
+      "artist": "Moteris",
+      "title": "When Stars Collide  (Original Mix)",
+      "label": "Moss & Moon Music",
+      "started_at": 1795936669.3412979,
+      "key": "6A",
+      "bpm": 122.0,
+      "deeper_states_play_count": 10,
+      "colours": {
+        "key": "#39e68f",
+        "play_count": "#f22424",
+        "artist": "#50e6b9",
         "bpm": "#50e680"
       }
     }
