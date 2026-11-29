@@ -4,7 +4,7 @@
   "episode_ended": false,
   "episode_title": "DEEPER STATES EPISODE 443-444 36HR SPECIAL",
   "episode_started_at": 1795847200.5638728,
-  "updated_at": 1795945556,
+  "updated_at": 1795945883,
   "tracks": [
     {
       "artist": "ID",
@@ -5133,6 +5133,21 @@
         "key": "#e68f39",
         "play_count": "#24f2d2",
         "artist": "#e650a7",
+        "bpm": "#50e680"
+      }
+    },
+    {
+      "artist": "Lost Desert, Felix Raphael",
+      "title": "Floatish (Hermanez Remix)",
+      "label": "Bedrock",
+      "started_at": 1795945883.4384904,
+      "key": "2A",
+      "bpm": 121.9912,
+      "deeper_states_play_count": 2,
+      "colours": {
+        "key": "#e68f39",
+        "play_count": "#24f247",
+        "artist": "#50e6de",
         "bpm": "#50e680"
       }
     }
