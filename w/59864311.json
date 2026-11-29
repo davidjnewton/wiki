@@ -4,7 +4,7 @@
   "episode_ended": false,
   "episode_title": "DEEPER STATES EPISODE 443-444 36HR SPECIAL",
   "episode_started_at": 1795847200.5638728,
-  "updated_at": 1795929048,
+  "updated_at": 1795929333,
   "tracks": [
     {
       "artist": "ID",
@@ -4279,6 +4279,21 @@
         "play_count": "#24f247",
         "artist": "#50e65d",
         "bpm": "#50e67b"
+      }
+    },
+    {
+      "artist": "Paul Deep (AR)",
+      "title": "Pulsa De Nura (Original Mix)",
+      "label": "Sudbeat Music",
+      "started_at": 1795929333.5963876,
+      "key": "8A",
+      "bpm": 123.0,
+      "deeper_states_play_count": 2,
+      "colours": {
+        "key": "#398fe6",
+        "play_count": "#24f247",
+        "artist": "#7be650",
+        "bpm": "#50e67a"
       }
     }
   ],
