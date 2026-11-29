@@ -4,7 +4,7 @@
   "episode_ended": false,
   "episode_title": "DEEPER STATES EPISODE 443-444 36HR SPECIAL",
   "episode_started_at": 1795847200.5638728,
-  "updated_at": 1795971926,
+  "updated_at": 1795972253,
   "tracks": [
     {
       "artist": "ID",
@@ -6483,6 +6483,21 @@
         "key": "#e639e6",
         "play_count": "#2424f2",
         "artist": "#5067e6",
+        "bpm": "#50e674"
+      }
+    },
+    {
+      "artist": "Ezequiel Arias",
+      "title": "Solar (Extended Mix)",
+      "label": "Anjuna Beats",
+      "started_at": 1795972253.3916173,
+      "key": "11A",
+      "bpm": 124.0086,
+      "deeper_states_play_count": 8,
+      "colours": {
+        "key": "#e639e6",
+        "play_count": "#f26924",
+        "artist": "#50e6af",
         "bpm": "#50e674"
       }
     }
