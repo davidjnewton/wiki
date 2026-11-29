@@ -4,7 +4,7 @@
   "episode_ended": false,
   "episode_title": "DEEPER STATES EPISODE 443-444 36HR SPECIAL",
   "episode_started_at": 1795847200.5638728,
-  "updated_at": 1795911385,
+  "updated_at": 1795911646,
   "tracks": [
     {
       "artist": "ID",
@@ -3348,6 +3348,21 @@
         "key": "#e6b27e",
         "play_count": "#24f2d2",
         "artist": "#50e67d",
+        "bpm": "#50e67a"
+      }
+    },
+    {
+      "artist": "foglight",
+      "title": "Glitch State",
+      "label": "Mango Alley",
+      "started_at": 1795911646.6224236,
+      "key": "2A",
+      "bpm": 122.9844,
+      "deeper_states_play_count": 1,
+      "colours": {
+        "key": "#e68f39",
+        "play_count": "#24f2d2",
+        "artist": "#cf50e6",
         "bpm": "#50e67a"
       }
     }
