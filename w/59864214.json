@@ -4,7 +4,7 @@
   "episode_ended": false,
   "episode_title": "DEEPER STATES EPISODE 443-444 36HR SPECIAL",
   "episode_started_at": 1795847200.5638728,
-  "updated_at": 1795925943,
+  "updated_at": 1795926447,
   "tracks": [
     {
       "artist": "ID",
@@ -4113,6 +4113,36 @@
         "key": "#39e68f",
         "play_count": "#24f2d2",
         "artist": "#50e1e6",
+        "bpm": "#50e680"
+      }
+    },
+    {
+      "artist": "Forty Cats",
+      "title": "Recovering (Original Mix)",
+      "label": "Balance Music",
+      "started_at": 1795926177.2351553,
+      "key": "7A",
+      "bpm": 122.0,
+      "deeper_states_play_count": 1,
+      "colours": {
+        "key": "#39e6e6",
+        "play_count": "#24f2d2",
+        "artist": "#50b1e6",
+        "bpm": "#50e680"
+      }
+    },
+    {
+      "artist": "Nico Martinez",
+      "title": "Trambo (Original Mix)",
+      "label": "YOMO",
+      "started_at": 1795926447.2652385,
+      "key": "7A",
+      "bpm": 121.99199999999999,
+      "deeper_states_play_count": 2,
+      "colours": {
+        "key": "#39e6e6",
+        "play_count": "#24f247",
+        "artist": "#e68a50",
         "bpm": "#50e680"
       }
     }
