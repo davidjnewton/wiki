@@ -4,7 +4,7 @@
   "episode_ended": false,
   "episode_title": "DEEPER STATES EPISODE 443-444 36HR SPECIAL",
   "episode_started_at": 1795847200.5638728,
-  "updated_at": 1795960879,
+  "updated_at": 1795961206,
   "tracks": [
     {
       "artist": "ID",
@@ -5913,6 +5913,21 @@
         "key": "#39e68f",
         "play_count": "#65f224",
         "artist": "#e6506c",
+        "bpm": "#50e67a"
+      }
+    },
+    {
+      "artist": "NOIYSE PROJECT & Bachir Salloum",
+      "title": "Vivid Imagination (Tantum Remix)",
+      "label": "Mango Alley",
+      "started_at": 1795961206.178119,
+      "key": "6A",
+      "bpm": 122.976,
+      "deeper_states_play_count": 1,
+      "colours": {
+        "key": "#39e68f",
+        "play_count": "#24f2d2",
+        "artist": "#50e6c5",
         "bpm": "#50e67a"
       }
     }
