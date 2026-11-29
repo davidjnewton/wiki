@@ -4,7 +4,7 @@
   "episode_ended": false,
   "episode_title": "DEEPER STATES EPISODE 443-444 36HR SPECIAL",
   "episode_started_at": 1795847200.5638728,
-  "updated_at": 1795974074,
+  "updated_at": 1795974443,
   "tracks": [
     {
       "artist": "ID",
@@ -6588,6 +6588,21 @@
         "key": "#e6e67e",
         "play_count": "#65f224",
         "artist": "#50e691",
+        "bpm": "#50e674"
+      }
+    },
+    {
+      "artist": "Solis [US]",
+      "title": "Ascendant (Extended Mix)",
+      "label": "Univack",
+      "started_at": 1795974443.6489913,
+      "key": "4B",
+      "bpm": 124.0086,
+      "deeper_states_play_count": 2,
+      "colours": {
+        "key": "#b2e67e",
+        "play_count": "#24f247",
+        "artist": "#6ee650",
         "bpm": "#50e674"
       }
     }
