@@ -4,7 +4,7 @@
   "episode_ended": false,
   "episode_title": "DEEPER STATES EPISODE 443-444 36HR SPECIAL",
   "episode_started_at": 1795847200.5638728,
-  "updated_at": 1795958604,
+  "updated_at": 1795959006,
   "tracks": [
     {
       "artist": "ID",
@@ -5793,6 +5793,21 @@
         "key": "#e68f39",
         "play_count": "#24f247",
         "artist": "#8e50e6",
+        "bpm": "#50e67a"
+      }
+    },
+    {
+      "artist": "Puck, Nico Martinez",
+      "title": "Drift State (Original Mix)",
+      "label": "Kitchen Recordings",
+      "started_at": 1795959006.9316206,
+      "key": "2A",
+      "bpm": 123.0,
+      "deeper_states_play_count": 1,
+      "colours": {
+        "key": "#e68f39",
+        "play_count": "#24f2d2",
+        "artist": "#e6a250",
         "bpm": "#50e67a"
       }
     }
