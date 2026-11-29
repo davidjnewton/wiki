@@ -4,7 +4,7 @@
   "episode_ended": false,
   "episode_title": "DEEPER STATES EPISODE 443-444 36HR SPECIAL",
   "episode_started_at": 1795847200.5638728,
-  "updated_at": 1795943228,
+  "updated_at": 1795943540,
   "tracks": [
     {
       "artist": "ID",
@@ -5013,6 +5013,21 @@
         "key": "#e68f39",
         "play_count": "#24f247",
         "artist": "#e65087",
+        "bpm": "#50e67a"
+      }
+    },
+    {
+      "artist": "Hotmode",
+      "title": "Nights (Original Mix)",
+      "label": "Nightcolours",
+      "started_at": 1795943540.1384907,
+      "key": "2A",
+      "bpm": 123.0,
+      "deeper_states_play_count": 2,
+      "colours": {
+        "key": "#e68f39",
+        "play_count": "#24f247",
+        "artist": "#e66c50",
         "bpm": "#50e67a"
       }
     }
