@@ -4,7 +4,7 @@
   "episode_ended": false,
   "episode_title": "DEEPER STATES EPISODE 443-444 36HR SPECIAL",
   "episode_started_at": 1795847200.5638728,
-  "updated_at": 1795923335,
+  "updated_at": 1795923614,
   "tracks": [
     {
       "artist": "ID",
@@ -3978,6 +3978,21 @@
         "key": "#39e68f",
         "play_count": "#24f2d2",
         "artist": "#b9e650",
+        "bpm": "#50e67a"
+      }
+    },
+    {
+      "artist": "Nila, Four Candles",
+      "title": "Sleep Talking (Four Candles Remix)",
+      "label": "Keep Thinking",
+      "started_at": 1795923614.9395764,
+      "key": "6A",
+      "bpm": 123.0004,
+      "deeper_states_play_count": 3,
+      "colours": {
+        "key": "#39e68f",
+        "play_count": "#65f224",
+        "artist": "#62e650",
         "bpm": "#50e67a"
       }
     }
