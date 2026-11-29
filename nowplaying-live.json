@@ -4,7 +4,7 @@
   "episode_ended": false,
   "episode_title": "DEEPER STATES EPISODE 443-444 36HR SPECIAL",
   "episode_started_at": 1795847200.5638728,
-  "updated_at": 1795950746,
+  "updated_at": 1795951098,
   "tracks": [
     {
       "artist": "ID",
@@ -5388,6 +5388,21 @@
         "key": "#39e68f",
         "play_count": "#65717b",
         "artist": "#65717b",
+        "bpm": "#50e686"
+      }
+    },
+    {
+      "artist": "EANP",
+      "title": "Skyscrapers (Original Mix)",
+      "label": "Higher State",
+      "started_at": 1795951098.0113177,
+      "key": "6A",
+      "bpm": 120.984,
+      "deeper_states_play_count": 3,
+      "colours": {
+        "key": "#39e68f",
+        "play_count": "#65f224",
+        "artist": "#e6a750",
         "bpm": "#50e686"
       }
     }
