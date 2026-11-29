@@ -4,7 +4,7 @@
   "episode_ended": false,
   "episode_title": "DEEPER STATES EPISODE 443-444 36HR SPECIAL",
   "episode_started_at": 1795847200.5638728,
-  "updated_at": 1795927332,
+  "updated_at": 1795927866,
   "tracks": [
     {
       "artist": "ID",
@@ -4189,6 +4189,36 @@
         "play_count": "#24f2d2",
         "artist": "#5069e6",
         "bpm": "#50e680"
+      }
+    },
+    {
+      "artist": "Ric Niels & George Alhabel",
+      "title": "Mentalism",
+      "label": "Mango Alley",
+      "started_at": 1795927560.3834422,
+      "key": "7A",
+      "bpm": 123.0004,
+      "deeper_states_play_count": 1,
+      "colours": {
+        "key": "#39e6e6",
+        "play_count": "#24f2d2",
+        "artist": "#e65098",
+        "bpm": "#50e67a"
+      }
+    },
+    {
+      "artist": "Jamie Stevens",
+      "title": "Kanlan (Extended Mix)",
+      "label": "Meanwhile",
+      "started_at": 1795927866.428889,
+      "key": "7A",
+      "bpm": 123.0004,
+      "deeper_states_play_count": 4,
+      "colours": {
+        "key": "#39e6e6",
+        "play_count": "#b1f224",
+        "artist": "#e150e6",
+        "bpm": "#50e67a"
       }
     }
   ],
