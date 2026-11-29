@@ -4,7 +4,7 @@
   "episode_ended": false,
   "episode_title": "DEEPER STATES EPISODE 443-444 36HR SPECIAL",
   "episode_started_at": 1795847200.5638728,
-  "updated_at": 1795915838,
+  "updated_at": 1795916072,
   "tracks": [
     {
       "artist": "ID",
@@ -3588,6 +3588,21 @@
         "key": "#e6e639",
         "play_count": "#f0f224",
         "artist": "#bb50e6",
+        "bpm": "#50e680"
+      }
+    },
+    {
+      "artist": "Jamie Stevens",
+      "title": "The Beneficiary",
+      "label": "Bedrock",
+      "started_at": 1795916072.1107435,
+      "key": "3A",
+      "bpm": 121.9914,
+      "deeper_states_play_count": 1,
+      "colours": {
+        "key": "#e6e639",
+        "play_count": "#24f2d2",
+        "artist": "#e150e6",
         "bpm": "#50e680"
       }
     }
