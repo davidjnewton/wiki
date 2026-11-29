@@ -4,7 +4,7 @@
   "episode_ended": false,
   "episode_title": "DEEPER STATES EPISODE 443-444 36HR SPECIAL",
   "episode_started_at": 1795847200.5638728,
-  "updated_at": 1795928202,
+  "updated_at": 1795928538,
   "tracks": [
     {
       "artist": "ID",
@@ -4233,6 +4233,21 @@
         "key": "#39e6e6",
         "play_count": "#24f247",
         "artist": "#a050e6",
+        "bpm": "#50e67a"
+      }
+    },
+    {
+      "artist": "Victor Crain",
+      "title": "Boxwood Grove (Original Mix)",
+      "label": "Luum",
+      "started_at": 1795928538.5064213,
+      "key": "7A",
+      "bpm": 123.00859999999999,
+      "deeper_states_play_count": 2,
+      "colours": {
+        "key": "#39e6e6",
+        "play_count": "#24f247",
+        "artist": "#e650cf",
         "bpm": "#50e67a"
       }
     }
