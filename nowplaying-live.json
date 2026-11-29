@@ -4,7 +4,7 @@
   "episode_ended": false,
   "episode_title": "DEEPER STATES EPISODE 443-444 36HR SPECIAL",
   "episode_started_at": 1795847200.5638728,
-  "updated_at": 1795968677,
+  "updated_at": 1795968911,
   "tracks": [
     {
       "artist": "ID",
@@ -6318,6 +6318,21 @@
         "key": "#398fe6",
         "play_count": "#2424f2",
         "artist": "#50e6a0",
+        "bpm": "#50e67a"
+      }
+    },
+    {
+      "artist": "Jamie Stevens, Kasey Taylor",
+      "title": "L'alba (Original Mix)",
+      "label": "Sudbeat",
+      "started_at": 1795968911.046603,
+      "key": "8A",
+      "bpm": 122.95,
+      "deeper_states_play_count": 0,
+      "colours": {
+        "key": "#398fe6",
+        "play_count": "#2424f2",
+        "artist": "#71e650",
         "bpm": "#50e67a"
       }
     }
