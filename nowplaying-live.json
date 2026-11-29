@@ -4,7 +4,7 @@
   "episode_ended": false,
   "episode_title": "DEEPER STATES EPISODE 443-444 36HR SPECIAL",
   "episode_started_at": 1795847200.5638728,
-  "updated_at": 1795936096,
+  "updated_at": 1795936366,
   "tracks": [
     {
       "artist": "ID",
@@ -4638,6 +4638,21 @@
         "key": "#39e68f",
         "play_count": "#f24524",
         "artist": "#e65082",
+        "bpm": "#50e680"
+      }
+    },
+    {
+      "artist": "Gab Oliver, McKeown & Bassiray",
+      "title": "So (McKeown & Bassiray Breaks Remix)",
+      "label": "Zero Tolerance Recordings",
+      "started_at": 1795936366.3012207,
+      "key": "6A",
+      "bpm": 122.0,
+      "deeper_states_play_count": 3,
+      "colours": {
+        "key": "#39e68f",
+        "play_count": "#65f224",
+        "artist": "#5053e6",
         "bpm": "#50e680"
       }
     }
