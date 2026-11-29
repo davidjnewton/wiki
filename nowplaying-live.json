@@ -4,7 +4,7 @@
   "episode_ended": false,
   "episode_title": "DEEPER STATES EPISODE 443-444 36HR SPECIAL",
   "episode_started_at": 1795847200.5638728,
-  "updated_at": 1795916969,
+  "updated_at": 1795917122,
   "tracks": [
     {
       "artist": "ID",
@@ -3649,6 +3649,21 @@
         "play_count": "#24f2d2",
         "artist": "#e67b50",
         "bpm": "#50e67b"
+      }
+    },
+    {
+      "artist": "Madloch, Subnode",
+      "title": "A Fading Dream (Remixes) (Original Mix)",
+      "label": "Sound Avenue",
+      "started_at": 1795917122.236536,
+      "key": "4A",
+      "bpm": 122.952,
+      "deeper_states_play_count": 1,
+      "colours": {
+        "key": "#8fe639",
+        "play_count": "#24f2d2",
+        "artist": "#d750e6",
+        "bpm": "#50e67a"
       }
     }
   ],
