@@ -4,7 +4,7 @@
   "episode_ended": false,
   "episode_title": "DEEPER STATES EPISODE 443-444 36HR SPECIAL",
   "episode_started_at": 1795847200.5638728,
-  "updated_at": 1795944752,
+  "updated_at": 1795945025,
   "tracks": [
     {
       "artist": "ID",
@@ -5088,6 +5088,21 @@
         "key": "#e68f39",
         "play_count": "#24f2d2",
         "artist": "#50e673",
+        "bpm": "#50e680"
+      }
+    },
+    {
+      "artist": "Semsei",
+      "title": "Nomasoul (Extended Mix)",
+      "label": "Not What It Seems",
+      "started_at": 1795945025.3347394,
+      "key": "5B",
+      "bpm": 121.9914,
+      "deeper_states_play_count": 1,
+      "colours": {
+        "key": "#7ee67e",
+        "play_count": "#24f2d2",
+        "artist": "#e6506c",
         "bpm": "#50e680"
       }
     }
