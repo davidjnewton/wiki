@@ -4,7 +4,7 @@
   "episode_ended": false,
   "episode_title": "DEEPER STATES EPISODE 443-444 36HR SPECIAL",
   "episode_started_at": 1795847200.5638728,
-  "updated_at": 1795968911,
+  "updated_at": 1795969190,
   "tracks": [
     {
       "artist": "ID",
@@ -6333,6 +6333,21 @@
         "key": "#398fe6",
         "play_count": "#2424f2",
         "artist": "#71e650",
+        "bpm": "#50e67a"
+      }
+    },
+    {
+      "artist": "IGCI\u00d8",
+      "title": "Divine Rest (Yumi Kobayashi Remix)",
+      "label": "Future Avenue",
+      "started_at": 1795969190.0757194,
+      "key": "8A",
+      "bpm": 122.95,
+      "deeper_states_play_count": 1,
+      "colours": {
+        "key": "#398fe6",
+        "play_count": "#24f2d2",
+        "artist": "#5093e6",
         "bpm": "#50e67a"
       }
     }
