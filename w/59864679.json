@@ -4,7 +4,7 @@
   "episode_ended": false,
   "episode_title": "DEEPER STATES EPISODE 443-444 36HR SPECIAL",
   "episode_started_at": 1795847200.5638728,
-  "updated_at": 1795939993,
+  "updated_at": 1795940389,
   "tracks": [
     {
       "artist": "ID",
@@ -4849,6 +4849,21 @@
         "play_count": "#24f2d2",
         "artist": "#e65087",
         "bpm": "#50e680"
+      }
+    },
+    {
+      "artist": "Kabi (AR), Agust\u00edn Ficarra",
+      "title": "Keep You Close  (Original Mix)",
+      "label": "Balance Music",
+      "started_at": 1795940389.7806184,
+      "key": "12B",
+      "bpm": 122.92500000000001,
+      "deeper_states_play_count": 5,
+      "colours": {
+        "key": "#e67eb2",
+        "play_count": "#f0f224",
+        "artist": "#50e6c0",
+        "bpm": "#50e67b"
       }
     }
   ],
