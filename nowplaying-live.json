@@ -4,7 +4,7 @@
   "episode_ended": false,
   "episode_title": "DEEPER STATES EPISODE 443-444 36HR SPECIAL",
   "episode_started_at": 1795847200.5638728,
-  "updated_at": 1795964632,
+  "updated_at": 1795964905,
   "tracks": [
     {
       "artist": "ID",
@@ -6108,6 +6108,21 @@
         "key": "#39e68f",
         "play_count": "#24f2d2",
         "artist": "#8a50e6",
+        "bpm": "#50e67a"
+      }
+    },
+    {
+      "artist": "Gonza Garnica",
+      "title": "Wave (Original Mix)",
+      "label": "South America Avenue",
+      "started_at": 1795964905.5902088,
+      "key": "6A",
+      "bpm": 123.00859999999999,
+      "deeper_states_play_count": 0,
+      "colours": {
+        "key": "#39e68f",
+        "play_count": "#2424f2",
+        "artist": "#7be650",
         "bpm": "#50e67a"
       }
     }
