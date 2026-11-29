@@ -4,7 +4,7 @@
   "episode_ended": false,
   "episode_title": "DEEPER STATES EPISODE 443-444 36HR SPECIAL",
   "episode_started_at": 1795847200.5638728,
-  "updated_at": 1795917122,
+  "updated_at": 1795917521,
   "tracks": [
     {
       "artist": "ID",
@@ -3663,6 +3663,21 @@
         "key": "#8fe639",
         "play_count": "#24f2d2",
         "artist": "#d750e6",
+        "bpm": "#50e67a"
+      }
+    },
+    {
+      "artist": "Tonaco",
+      "title": "Howler (Original Mix)",
+      "label": "Meanwhile",
+      "started_at": 1795917521.2927513,
+      "key": "4A",
+      "bpm": 122.99999999999999,
+      "deeper_states_play_count": 2,
+      "colours": {
+        "key": "#8fe639",
+        "play_count": "#24f247",
+        "artist": "#e650de",
         "bpm": "#50e67a"
       }
     }
