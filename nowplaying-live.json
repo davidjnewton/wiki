@@ -4,7 +4,7 @@
   "episode_ended": false,
   "episode_title": "DEEPER STATES EPISODE 443-444 36HR SPECIAL",
   "episode_started_at": 1795847200.5638728,
-  "updated_at": 1795948379,
+  "updated_at": 1795948619,
   "tracks": [
     {
       "artist": "ID",
@@ -5269,6 +5269,21 @@
         "play_count": "#f22424",
         "artist": "#e650d7",
         "bpm": "#50e680"
+      }
+    },
+    {
+      "artist": "Bondarev",
+      "title": "Mind Fluctuation (Casnik & Redspace Remix)",
+      "label": "Mango Alley",
+      "started_at": 1795948619.7376862,
+      "key": "4A",
+      "bpm": 122.45,
+      "deeper_states_play_count": 2,
+      "colours": {
+        "key": "#8fe639",
+        "play_count": "#24f247",
+        "artist": "#50e6e3",
+        "bpm": "#50e67d"
       }
     }
   ],
