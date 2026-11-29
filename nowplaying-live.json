@@ -4,7 +4,7 @@
   "episode_ended": false,
   "episode_title": "DEEPER STATES EPISODE 443-444 36HR SPECIAL",
   "episode_started_at": 1795847200.5638728,
-  "updated_at": 1795937086,
+  "updated_at": 1795937470,
   "tracks": [
     {
       "artist": "ID",
@@ -4699,6 +4699,21 @@
         "play_count": "#24f2d2",
         "artist": "#50e653",
         "bpm": "#50e680"
+      }
+    },
+    {
+      "artist": "Gowzer",
+      "title": "Distant Current (Original Mix)",
+      "label": "Tradeston",
+      "started_at": 1795937470.4463475,
+      "key": "6A",
+      "bpm": 121.70589799999999,
+      "deeper_states_play_count": 2,
+      "colours": {
+        "key": "#39e68f",
+        "play_count": "#24f247",
+        "artist": "#50e6dc",
+        "bpm": "#50e682"
       }
     }
   ],
