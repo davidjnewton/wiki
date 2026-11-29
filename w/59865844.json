@@ -4,7 +4,7 @@
   "episode_ended": false,
   "episode_title": "DEEPER STATES EPISODE 443-444 36HR SPECIAL",
   "episode_started_at": 1795847200.5638728,
-  "updated_at": 1795975061,
+  "updated_at": 1795975340,
   "tracks": [
     {
       "artist": "ID",
@@ -6633,6 +6633,21 @@
         "key": "#b2e67e",
         "play_count": "#f24524",
         "artist": "#afe650",
+        "bpm": "#50e674"
+      }
+    },
+    {
+      "artist": "Al Park",
+      "title": "Steady Elevation (NiQLa Remix)",
+      "label": "Schallmauer",
+      "started_at": 1795975340.7421494,
+      "key": "4B",
+      "bpm": 124.0252,
+      "deeper_states_play_count": 3,
+      "colours": {
+        "key": "#b2e67e",
+        "play_count": "#65f224",
+        "artist": "#50d9e6",
         "bpm": "#50e674"
       }
     }
