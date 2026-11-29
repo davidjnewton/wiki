@@ -4,7 +4,7 @@
   "episode_ended": false,
   "episode_title": "DEEPER STATES EPISODE 443-444 36HR SPECIAL",
   "episode_started_at": 1795847200.5638728,
-  "updated_at": 1795946807,
+  "updated_at": 1795947104,
   "tracks": [
     {
       "artist": "ID",
@@ -5193,6 +5193,21 @@
         "key": "#e68f39",
         "play_count": "#24f2d2",
         "artist": "#87e650",
+        "bpm": "#50e680"
+      }
+    },
+    {
+      "artist": "Maze 28",
+      "title": "The Observer (Original Mix)",
+      "label": "Movement",
+      "started_at": 1795947104.5683174,
+      "key": "3A",
+      "bpm": 121.99199999999999,
+      "deeper_states_play_count": 1,
+      "colours": {
+        "key": "#e6e639",
+        "play_count": "#24f2d2",
+        "artist": "#e68250",
         "bpm": "#50e680"
       }
     }
