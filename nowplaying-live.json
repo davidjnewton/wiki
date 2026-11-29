@@ -4,7 +4,7 @@
   "episode_ended": false,
   "episode_title": "DEEPER STATES EPISODE 443-444 36HR SPECIAL",
   "episode_started_at": 1795847200.5638728,
-  "updated_at": 1795912840,
+  "updated_at": 1795913029,
   "tracks": [
     {
       "artist": "ID",
@@ -3423,6 +3423,21 @@
         "key": "#e6e639",
         "play_count": "#65717b",
         "artist": "#65717b",
+        "bpm": "#50e67a"
+      }
+    },
+    {
+      "artist": "Ric Niels",
+      "title": "Morning Dew (Original Mix)",
+      "label": "Plattenbank",
+      "started_at": 1795913029.767203,
+      "key": "3A",
+      "bpm": 122.99999999999999,
+      "deeper_states_play_count": 3,
+      "colours": {
+        "key": "#e6e639",
+        "play_count": "#65f224",
+        "artist": "#a050e6",
         "bpm": "#50e67a"
       }
     }
