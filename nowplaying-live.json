@@ -4,7 +4,7 @@
   "episode_ended": false,
   "episode_title": "DEEPER STATES EPISODE 443-444 36HR SPECIAL",
   "episode_started_at": 1795847200.5638728,
-  "updated_at": 1795933870,
+  "updated_at": 1795934113,
   "tracks": [
     {
       "artist": "ID",
@@ -4518,6 +4518,21 @@
         "key": "#39e639",
         "play_count": "#b1f224",
         "artist": "#e65080",
+        "bpm": "#50e680"
+      }
+    },
+    {
+      "artist": "Hraach, Tim Green",
+      "title": "Promises (Tim Green Edit)",
+      "label": "Balance Music",
+      "started_at": 1795934113.068623,
+      "key": "5A",
+      "bpm": 121.9922,
+      "deeper_states_play_count": 1,
+      "colours": {
+        "key": "#39e639",
+        "play_count": "#24f2d2",
+        "artist": "#50e68c",
         "bpm": "#50e680"
       }
     }
