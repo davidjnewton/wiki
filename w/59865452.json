@@ -4,7 +4,7 @@
   "episode_ended": false,
   "episode_title": "DEEPER STATES EPISODE 443-444 36HR SPECIAL",
   "episode_started_at": 1795847200.5638728,
-  "updated_at": 1795963267,
+  "updated_at": 1795963582,
   "tracks": [
     {
       "artist": "ID",
@@ -6034,6 +6034,21 @@
         "play_count": "#b1f224",
         "artist": "#e6ac50",
         "bpm": "#50e680"
+      }
+    },
+    {
+      "artist": "Pablo Bolivar, FERHE",
+      "title": "Only by Firelight (Revisited)",
+      "label": "Halo To Vibe",
+      "started_at": 1795963582.4284966,
+      "key": "6A",
+      "bpm": 122.95,
+      "deeper_states_play_count": 1,
+      "colours": {
+        "key": "#39e68f",
+        "play_count": "#24f2d2",
+        "artist": "#50e6cd",
+        "bpm": "#50e67a"
       }
     }
   ],
