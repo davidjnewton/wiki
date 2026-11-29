@@ -4,7 +4,7 @@
   "episode_ended": false,
   "episode_title": "DEEPER STATES EPISODE 443-444 36HR SPECIAL",
   "episode_started_at": 1795847200.5638728,
-  "updated_at": 1795938844,
+  "updated_at": 1795939171,
   "tracks": [
     {
       "artist": "ID",
@@ -4788,6 +4788,21 @@
         "key": "#3939e6",
         "play_count": "#f0f224",
         "artist": "#50e6dc",
+        "bpm": "#50e680"
+      }
+    },
+    {
+      "artist": "LARSa",
+      "title": "Passo",
+      "label": "Katchuli",
+      "started_at": 1795939171.645116,
+      "key": "9A",
+      "bpm": 121.9914,
+      "deeper_states_play_count": 1,
+      "colours": {
+        "key": "#3939e6",
+        "play_count": "#24f2d2",
+        "artist": "#e69850",
         "bpm": "#50e680"
       }
     }
