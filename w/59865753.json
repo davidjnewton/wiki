@@ -4,7 +4,7 @@
   "episode_ended": false,
   "episode_title": "DEEPER STATES EPISODE 443-444 36HR SPECIAL",
   "episode_started_at": 1795847200.5638728,
-  "updated_at": 1795972253,
+  "updated_at": 1795972598,
   "tracks": [
     {
       "artist": "ID",
@@ -6498,6 +6498,21 @@
         "key": "#e639e6",
         "play_count": "#f26924",
         "artist": "#50e6af",
+        "bpm": "#50e674"
+      }
+    },
+    {
+      "artist": "Gian Luka",
+      "title": "Fortress (Original Mix)",
+      "label": "Keep Thinking",
+      "started_at": 1795972598.4269884,
+      "key": "11A",
+      "bpm": 123.97500000000001,
+      "deeper_states_play_count": 2,
+      "colours": {
+        "key": "#e639e6",
+        "play_count": "#24f247",
+        "artist": "#78e650",
         "bpm": "#50e674"
       }
     }
