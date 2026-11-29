@@ -4,7 +4,7 @@
   "episode_ended": false,
   "episode_title": "DEEPER STATES EPISODE 443-444 36HR SPECIAL",
   "episode_started_at": 1795847200.5638728,
-  "updated_at": 1795933612,
+  "updated_at": 1795933870,
   "tracks": [
     {
       "artist": "ID",
@@ -4503,6 +4503,21 @@
         "key": "#39e639",
         "play_count": "#24f2d2",
         "artist": "#7be650",
+        "bpm": "#50e680"
+      }
+    },
+    {
+      "artist": "Brann (AR)",
+      "title": "Thorn (Matias Chilano Remix)",
+      "label": "Particles",
+      "started_at": 1795933870.0484905,
+      "key": "5A",
+      "bpm": 121.9914,
+      "deeper_states_play_count": 4,
+      "colours": {
+        "key": "#39e639",
+        "play_count": "#b1f224",
+        "artist": "#e65080",
         "bpm": "#50e680"
       }
     }
