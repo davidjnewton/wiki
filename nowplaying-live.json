@@ -4,7 +4,7 @@
   "episode_ended": false,
   "episode_title": "DEEPER STATES EPISODE 443-444 36HR SPECIAL",
   "episode_started_at": 1795847200.5638728,
-  "updated_at": 1795969754,
+  "updated_at": 1795969955,
   "tracks": [
     {
       "artist": "ID",
@@ -6378,6 +6378,21 @@
         "key": "#398fe6",
         "play_count": "#f0f224",
         "artist": "#5078e6",
+        "bpm": "#50e674"
+      }
+    },
+    {
+      "artist": "Jamie Stevens, Anthony Pappa",
+      "title": "Hold You Back (Luke Brancaccio & Gai Barone Remix)",
+      "label": "Selador",
+      "started_at": 1795969955.1342,
+      "key": "8A",
+      "bpm": 124.0,
+      "deeper_states_play_count": 8,
+      "colours": {
+        "key": "#398fe6",
+        "play_count": "#f26924",
+        "artist": "#50e6b6",
         "bpm": "#50e674"
       }
     }
