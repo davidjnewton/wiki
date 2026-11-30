@@ -1,10 +1,9 @@
 {
   "version": 1,
-  "on_air": true,
-  "episode_ended": false,
+  "on_air": false,
+  "episode_ended": true,
   "episode_title": "DEEPER STATES EPISODE 443-444 36HR SPECIAL",
-  "episode_started_at": 1795847200.5638728,
-  "updated_at": 1796018965,
+  "updated_at": 1796018969,
   "tracks": [
     {
       "artist": "ID",
@@ -6716,6 +6715,7 @@
       "title": "Begin Again (Extended Mix)",
       "label": "Musique de Lune",
       "started_at": 1795976891.9175475,
+      "ended_at": 1796018969.5775676,
       "key": "4A",
       "bpm": 124.03200000000001,
       "deeper_states_play_count": 7,
